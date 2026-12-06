@@ -31,3 +31,7 @@ pnpm run dev
 # or
 npm run dev
 ```
+
+## totally accurate troubleshooting steps
+
+if you're having trouble connecting to the website, try praying to the almighty :3c and try again!!
