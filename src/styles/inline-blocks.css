@@ -1,0 +1,74 @@
+code,
+kbd {
+    display: inline-block;
+    font-family: "JetBrains Mono";
+    padding: 0 0.2rem;
+    border-radius: 0.15rem;
+}
+
+code {
+    background: rgb(20, 13, 0);
+    color: rgb(255, 220, 140);
+}
+
+kbd {
+    background: rgb(0, 18, 20);
+    color: rgb(140, 249, 255);
+}
+
+kbd.plain {
+    display: inline-block;
+    font-family: "JetBrains Mono";
+    color: #777;
+}
+
+kbd.plain::before {
+    content: "<";
+}
+
+kbd.plain::after {
+    content: ">";
+}
+
+a.-ba,
+a.plain {
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+a:not(.-ba) {
+    text-decoration: none;
+    display: inline-block;
+
+    color: #aaa;
+
+    transition: color 0.2s ease;
+}
+
+a:not(.-ba):hover {
+    text-decoration: underline;
+    color: #777;
+}
+
+a.-ia:not(.keep-color) {
+    color: var(--bright-purple);
+}
+
+a.-ia:not(.keep-color):hover {
+    color: var(--purple);
+}
+
+.ipa,
+.ipa * {
+    color: var(--bright-purple);
+}
+
+a.disabled {
+    color: var(--bright-red) !important;
+    cursor: not-allowed !important;
+}
+
+a.disabled:hover {
+    color: var(--red) !important;
+}

@@ -1,0 +1,35 @@
+{
+    "name": "core",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite dev",
+        "build": "vite build",
+        "preview": "vite preview",
+        "prepare": "svelte-kit sync || echo ''",
+        "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+        "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+    },
+    "devDependencies": {
+        "@sveltejs/adapter-vercel": "^7.0.0",
+        "@sveltejs/kit": "^3.0.0",
+        "@sveltejs/vite-plugin-svelte": "^7.3.1",
+        "@types/node": "^26.6.6",
+        "prettier": "^3.9.10",
+        "prettier-plugin-svelte": "^4.1.1",
+        "svelte": "^5.57.3",
+        "svelte-check": "^4.7.8",
+        "tsx": "^4.23.15",
+        "typescript": "^6.0.3",
+        "vite": "^8.3.5"
+    },
+    "dependencies": {
+        "decimal.js": "^10.6.0",
+        "katex": "^0.18.10",
+        "shiki": "^4.6.0"
+    },
+    "imports": {
+        "#lib": "./src/lib/index.js",
+        "#lib/*": "./src/lib/*"
+    }
+}
