@@ -63,7 +63,7 @@ const redirects: LzRedirect[] = [
     },
 
     {
-        from: ["/repo", "/source", "/source-code"],
+        from: ["/repo", "/source", "/src"],
         to: "https://github.com/lapis-lanzuli/core",
         preservePath: true,
     },

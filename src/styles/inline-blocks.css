@@ -4,30 +4,23 @@ kbd {
     font-family: "JetBrains Mono";
     padding: 0 0.2rem;
     border-radius: 0.15rem;
+    line-height: 1.5;
 }
 
-code {
+/* code {
     background: rgb(20, 13, 0);
     color: rgb(255, 220, 140);
+} */
+
+code {
+    background: rgb(33, 7, 52);
+    color: rgb(221, 195, 255);
+    border: 1px solid rgb(190, 140, 255);
 }
 
 kbd {
-    background: rgb(0, 18, 20);
-    color: rgb(140, 249, 255);
-}
-
-kbd.plain {
-    display: inline-block;
-    font-family: "JetBrains Mono";
-    color: #777;
-}
-
-kbd.plain::before {
-    content: "<";
-}
-
-kbd.plain::after {
-    content: ">";
+    background: rgb(17, 0, 28);
+    color: rgb(236, 222, 255);
 }
 
 a.-ba,

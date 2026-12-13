@@ -22,56 +22,46 @@
         below to get in touch!
     </p>
 
-    <!-- <blockquote class="warning">
-        <b class="col bright yellow">Note:</b>
-        If you believe your inquiry is more related to <Ia
-            href="https://www.lanzaforge.org/contact"
-            external>Lanzaforge</Ia
-        > than to me personally, then please consider using the contact methods listed
-        on
-        <Ia href="https://www.lanzaforge.org/contact" external
-            >Lanzaforge's contact page</Ia
-        >.
-    </blockquote> -->
-
-    <h2>Email</h2>
+    <h2>email</h2>
 
     <blockquote>
         <p>
-            primary link: <a href="mailto:mail@lapis-lanzuli.dev">
-                mail@lapis-lanzuli.dev
-            </a><br />
+            <b>
+                primary link: <Ia href="mailto:mail@lapis-lanzuli.dev">
+                    mail@lapis-lanzuli.dev
+                </Ia>
+            </b><br />
             clicking the link above will open a <code>mailto:</code> link.
         </p>
     </blockquote>
 
     <p>
         emails sent to
-        <b>mail@lapis-lanzuli.dev</b>,
-        <b>hello@lapis-lanzuli.dev</b>, or
-        <b>support@lapis-lanzuli.dev</b>
+        <b>mail</b>,
+        <b>hello</b>, or
+        <b>support</b>
         are forwarded to my personal email address,
-        <a href="mailto:lapis-lanzuli@proton.me">lapis-lanzuli@proton.me</a>.
+        <Ia href="mailto:lapis-lanzuli@proton.me">lapis-lanzuli@proton.me</Ia>.
         feel free to contact my personal email address as well.
     </p>
 
     <p>
         <b>
             replies currently come from
-            <a href="mailto:lapis-lanzuli@proton.me">
+            <Ia href="mailto:lapis-lanzuli@proton.me">
                 lapis-lanzuli@proton.me
-            </a>, and not the
+            </Ia>, and not the
             <code><span class="dim">...</span>@lapis-lanzuli.dev</code> addresses.
         </b>
         thank you for your understanding!
     </p>
 
-    <h2>Social Media</h2>
+    <h2>social media</h2>
 
     <ul>
         <li>
             <h3>
-                Discord -
+                discord -
 
                 <code>lanzoor</code>
             </h3>
@@ -86,7 +76,7 @@
                 </b>
             </p>
         </li>
-        <li>
+        <!-- <li>
             <h3>
                 Reddit -
 
@@ -99,7 +89,7 @@
                 this is like an alternate contact method. use this if my Discord
                 somehow gets hacked or something.
             </p>
-        </li>
+        </li> -->
     </ul>
 
     <blockquote class="warning">

@@ -23,7 +23,6 @@
                 <h2>documents</h2>
                 <a href="/docs">documents</a>
                 <a href="/blog">blog</a>
-                <a href="/conventions">conventions</a>
             </div>
             <div class="group">
                 <h2>meta</h2>
@@ -68,9 +67,9 @@
                     />
                 </Ba>
 
-                <Ba href="https://www.reddit.com/user/lapis-lanzuli/" external>
+                <!-- <Ba href="https://www.reddit.com/user/lapis-lanzuli/" external>
                     <img src="/assets/icons/socials/reddit.svg" alt="Reddit" />
-                </Ba>
+                </Ba> -->
 
                 <Ba href="https://github.com/lapis-lanzuli" external>
                     <img src="/assets/icons/socials/github.svg" alt="GitHub" />

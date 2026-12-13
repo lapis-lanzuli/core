@@ -50,10 +50,9 @@
         i'm just a random student from korea who is obsessed with
         <span class="col green">programming</span>,
         <span class="col yellow">science</span>,
-        <span class="col orange">languages</span> and
-        <Ia href="/profile#interests">more</Ia>, nothing much. i started making
-        this website in
-        <span class="col bright cyan">early 2026</span> as a little project
+        <span class="col orange">languages</span> and more, nothing much. i
+        first started making this website in
+        <span class="col bright cyan">early 2026</span> as a little project,
         since i wanted a corner where people can find information about me.
         <b>
             this website just contains my projects and whatever my brain decided

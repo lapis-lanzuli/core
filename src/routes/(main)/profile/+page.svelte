@@ -2,6 +2,7 @@
     import { pickRandom, randInt } from "#lib";
     import type { LzMetadata } from "#lib/metadata.js";
     import Meta from "#lib/components/Meta.svelte";
+    import { Ia } from "#lib/components/Links/index.ts";
 
     const profileDesc = "very cool profile image of my original character Iris";
     const timeFormatter = new Intl.DateTimeFormat("en-US", {
@@ -163,20 +164,18 @@
                     <b>
                         i go by the name of
                         <span class="col bright purple">Lapis Lanzuli</span>,
-                        which is
-                        <i>roughly</i> pronounced
+                        which is roughly pronounced
                         <span class="ipa">/ˈlæpɪs lænˈzʊliː/</span>.
-                    </b><br />
-
-                    my name actually used to be
-                    <span class="col bright purple">Lanzoor</span> but i changed it.
+                    </b>
                 </p>
 
                 <p>
-                    my other names include la peace, Lanzy (<span class="ipa">
+                    my other names include <span class="col bright purple">
+                        Lanzoor
+                    </span>
+                    (former name), la peace, Lanzy (<span class="ipa">
                         /ˈlæn.ziː/
-                    </span>), Lapis, Lanzuli, lan lan man, Lan Z. Oore, and
-                    lanlanroll.
+                    </span>), Lapis, Lanzuli, lan lan man and Lan Z. Oore.
                 </p>
             </div>
         </li>
@@ -281,8 +280,6 @@
         <summary>i like anything tech-related!</summary>
 
         <section class="content">
-            <h1>programming</h1>
-
             <p>
                 <b>
                     programming has always been my favorite hobby, and also the
@@ -309,10 +306,6 @@
                     SvelteKit
                 </div>
                 ⬩
-                <div class="stack next">Next.js</div>
-            </div>
-
-            <div class="stacks">
                 <div class="stack svelte">Svelte</div>
                 ⬩
                 <div class="stack react">React</div>
@@ -326,82 +319,56 @@
                 <div class="stack html">HTML</div>
             </div>
 
-            <p>
-                <b>
-                    i primarily use
-                    <span class="col bright red">SvelteKit</span>
-                    for web projects, since it aligns with my coding principles and
-                    doesn't have much boilerplate.
-                </b>
-                i also have experience with
-                <b>Next.js</b> and <span class="col bright cyan">React</span>.
-            </p>
+            <div class="stacks">
+                <div class="stack python">Python</div>
+                ⬩
+                <div class="stack c">C</div>
+                ⬩
+                <div class="stack assembly">x86_64 Assembly (NASM Syntax)</div>
+            </div>
+
+            <div class="stacks">
+                <div class="stack shell">Bash</div>
+                ⬩
+                <div class="stack shell">Zsh</div>
+            </div>
 
             <p>
-                i have some experience with
-                <span class="col bright orange">backend</span>
-                development as well. i've built
+                <b>
+                    i primarily use SvelteKit for web projects, since it aligns
+                    with my coding principles and doesn't have much boilerplate.
+                </b>
+                i also <span class="dim">(unfortunately)</span> have experience
+                with React. i have some experience with backend development as
+                well. i've built
                 <b>
                     REST APIs, Discord bots, database integrations, and API
                     systems
                 </b> although most of them have been discontinued due to dismotivation.
             </p>
 
-            <hr />
-
-            <div class="stacks">
-                <div class="stack python">Python</div>
-                ⬩
-                <div class="stack c">C</div>
-                ⬩
-                <div class="stack rust">Rust</div>
-                ⬩
-                <div class="stack bash">Bash</div>
-                ⬩
-                <div class="stack zsh">Zsh</div>
-            </div>
-
             <p>
-                <b>
-                    i usually write scripts in <span class="col bright blue">
-                        python
-                    </span>
-                </b>
-                since it suits me the best. i find the syntax pretty straightforward
-                and easy to work with.
-                <b>i'm familiar with with most of the common libraries.</b>
+                <b> i usually write scripts with python and bash. </b>
+                i often make CLI/TUI programs & utilities and automate repetitive
+                tasks, such as making backups and running long commands. i like solving
+                <i>real</i> problems (see <Ia
+                    external
+                    href="https://github.com/lapis-lanzuli/kagipass"
+                >
+                    kagipass
+                </Ia>)
             </p>
 
-            <p>i mainly use python for:</p>
-
-            <ul>
-                <li>making CLI and TUI programs & utilities.</li>
-                <li>
-                    making math-related animation videos using
-                    <code>manim</code>.
-                </li>
-                <li>
-                    automating repetitive tasks, such as making backups and
-                    running long commands.
-                </li>
-            </ul>
+            <p>
+                lately i've also been getting into some low-level programming as
+                well. i learn C alongside assembly because i want to understand
+                how systems actually work.
+            </p>
 
             <hr />
 
-            <h1>cybersecurity</h1>
-
-            <div class="stacks">
-                <div class="stack">networking</div>
-                ⬩
-                <div class="stack">cryptography</div>
-                ⬩
-                <div class="stack">OSINT</div>
-                ⬩
-                <div class="stack">OPSEC</div>
-            </div>
-
             <p>
-                over time my interest in programming has led me towards
+                over time my interest in programming has also led me towards
                 networking and cybersecurity.
 
                 <b>
@@ -413,11 +380,8 @@
                     be
                     <span class="col bright green">improved</span>.
                 </b>
-            </p>
-
-            <p>
-                i like learning networking as well as how the internet actually
-                works. i'm also really interested in OSINT and OPSEC.
+                i like learning networking as well as how the internet actually works.
+                i'm also really interested in OSINT and OPSEC.
             </p>
         </section>
     </details>
@@ -426,128 +390,10 @@
         <summary>i like learning and making languages!</summary>
 
         <section class="content">
-            <ul>
-                <li>
-                    <h3>
-                        <div>
-                            korean <span class="adaptive-text-shadow col green">
-                                (<i>native</i>, C1)
-                            </span>
-                        </div>
-                    </h3>
-
-                    <p>i'm a native korean speaker!</p>
-                </li>
-                <li>
-                    <h3>
-                        <div>
-                            english <span
-                                class="adaptive-text-shadow col bright green"
-                            >
-                                (B2 ~ C1)
-                            </span>
-                        </div>
-                    </h3>
-
-                    <div class="content">
-                        <p>
-                            <b>
-                                i learned english through the immersion method.
-                            </b>
-                            i spent my free time consuming english content and communicating
-                            with friends online via text.
-                            <b>
-                                this method was very effective for me because I
-                                was able to learn while actually enjoying it.
-                            </b>
-                        </p>
-
-                        <p>
-                            i'm still a bit weak at language output, though. i
-                            tend to be really inconsistent, especially with
-                            writing and pronunciation. i'm actively trying to
-                            fix this by communicating with friends online and
-                            expressing my thoughts via writing.
-                        </p>
-                    </div>
-                </li>
-                <li>
-                    <h3>
-                        <div>
-                            japanese <span
-                                class="adaptive-text-shadow col bright yellow"
-                            >
-                                (B1 ~ B2, N3)
-                            </span>
-                        </div>
-                    </h3>
-
-                    <p>
-                        <b>
-                            i started learning japanese around <b>March 2025</b> after
-                            discovering japanese music and anime.
-                        </b>
-                        as a korean speaker,
-                        <b>
-                            i found japanese relatively easy because the two
-                            languages share similar grammar and vocabulary
-                            roots.
-                        </b>
-                    </p>
-                </li>
-                <li>
-                    <h3>
-                        <div>
-                            chinese <span
-                                class="adaptive-text-shadow col orange"
-                            >
-                                (A2, HSK 1 ~ 2)
-                            </span>
-                        </div>
-                    </h3>
-
-                    <div class="content">
-                        <p>
-                            i started learning chinese in around <b>
-                                early 2026
-                            </b> as another way to explore languages. i actually used
-                            to be HSK 3 when i was younger, but forgot most of it
-                            due to dismotivation.
-                        </p>
-                    </div>
-                </li>
-                <li>
-                    <h3>
-                        <div>
-                            spanish <span class="adaptive-text-shadow col red">
-                                (A2)
-                            </span>
-                        </div>
-                    </h3>
-
-                    <p>
-                        <b>
-                            spanish was the first romance language i ever
-                            started learning.
-                        </b>
-                        although i am still a beginner, i find the contrast between
-                        spanish and english pretty interesting.
-                    </p>
-                </li>
-            </ul>
-
             <p>
-                <b>
-                    i'm willing to help anyone learn or practice any of the
-                    languages listed above,
-                </b>
-                especially korean, english and japanese.
-                <i>i'm not really the best at teaching, though.</i> :c
+                <b>i can speak korean, english and chinese to some extent.</b> i'm
+                currently learning chinese, spanish and german!
             </p>
-
-            <hr />
-
-            <h1>linguistics</h1>
 
             <p>
                 <b>
@@ -571,34 +417,17 @@
         <section class="content">
             <p>
                 i <i>really</i> enjoy solving math problems in my free time,
-                <b>especially calculus and geometry.</b> calculus my beloved lmao
-            </p>
-
-            <p>
+                <b>especially calculus and algebra.</b>
                 <b>i have experience with writing LaTeX notes and proofs.</b>
                 i've created multiple math-related animations and demonstrations using
                 <code>manim</code>.
             </p>
 
-            <hr />
-
-            <div class="stacks">
-                <div class="stack col blue">astronomy</div>
-                ⬩
-                <div class="stack col purple">physics</div>
-                ⬩
-                <div class="stack col green">chemistry</div>
-                ⬩
-                <div class="stack col orange">thermodynamics</div>
-            </div>
-
             <p>
                 i enjoy studying most branches of science, but i especially find <b>
                     astronomy, physics, and chemistry
-                </b> the best.
-            </p>
-
-            <p>
+                </b>
+                the best.
                 <b>
                     i have been interested in astronomy since i was very young.
                 </b> it eventually led me towards physics. i enjoy learning about
@@ -608,53 +437,24 @@
     </details>
 
     <details id="media" class="collapsible">
-        <summary> i'm into a lot of medias and stuff! </summary>
+        <summary> i'm into a lot of medias! </summary>
 
         <section class="content">
-            <h1>anime & shows</h1>
-
             <p>
-                i enjoy watching stuff in my free time, especially anime and
-                object shows. my favorite genres of anime include:
+                <b>i enjoy watching stuff in my free time,</b> especially anime and
+                object shows. my favorite genres of anime include comedy, tragedy,
+                romance (especially yuri!!!) and slice of life.
             </p>
 
-            <ul>
-                <li>comedy! :D</li>
-                <li>tragedy! :C</li>
-                <li>romance in general, especially yuri.</li>
-                <li>slice of life.</li>
-            </ul>
-
-            <hr />
-
-            <h1>music</h1>
-
             <p>
-                <b>i always listen to music when programming or studying.</b>
-                it helps me lock in.
+                when programming or studying,
+                <b>i always listen to music because it helps me lock in.</b>
+                i enjoy listening to japanese music, (j-pop, vocaloid, anime music,
+                etc.) electronic music, game OSTs, and classical music.
             </p>
 
-            <ul>
-                <li>
-                    i love japanese music! examples include j-pop, vocaloid and
-                    anime music
-                </li>
-                <li>
-                    i like electronic music and game OSTs! i guess this is
-                    mostly because they've been a huge part in my childhood.
-                </li>
-                <li>i like classical music!</li>
-            </ul>
-
-            <hr />
-
-            <h1>gaming</h1>
-
             <p>
-                <b>
-                    i play games especially when i'm tired, as a way to just
-                    relax and have fun.
-                </b>
+                <b> i play games as a way to just distract myself have fun. </b>
                 i don't really take gaming competitively or seriously, though.
             </p>
 
@@ -762,15 +562,13 @@
         <summary> i like making stuff! </summary>
 
         <section class="content">
-            <h1>videos</h1>
-
             <p>
-                <b>i occasionally post funny videos to youtube.</b> most of them are
-                just inner jokes and memes you'll probably not understand, but i make
-                quality content once in a blue moon.
+                <b>
+                    although most of the videos are for my friend group, i also
+                    occasionally post funny videos to youtube.
+                </b> most of them are just EXTREMELY NICHE memes, but i do make quality
+                content once in a blue moon.
             </p>
-
-            <h1>music</h1>
         </section>
     </details>
 </section>
@@ -931,12 +729,6 @@
         background: transparent;
         transition: 200ms ease;
     }
-
-    .stacks .stack:hover {
-        cursor: pointer;
-        transform: scale(1.1);
-    }
-
     .stacks .stack.svelte {
         color: #ff3e00;
     }
@@ -961,8 +753,11 @@
     .stacks .stack.c {
         color: #5c6bc0;
     }
-    .stacks .stack.rust {
-        color: #a04f12;
+    .stacks .stack.assembly {
+        color: #8e6e63;
+    }
+    .stacks .stack.shell {
+        color: #c1ffa2;
     }
 
     #languages ul li {
