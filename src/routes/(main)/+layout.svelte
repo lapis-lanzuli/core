@@ -13,7 +13,6 @@
 
     import { cleanupOldData } from "#lib/cleanup.js";
     import { Ia } from "#lib/components/Links/index.ts";
-    import { randInt } from "#lib";
 
     let { children } = $props();
 

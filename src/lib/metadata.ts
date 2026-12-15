@@ -27,7 +27,7 @@ export const descPlaceholder =
 export const LzMeta = {
     title: "lanzoor.dev",
     dates: {
-        lastUpdated: new Date("2026-12-13T21:30:00+09:00"),
+        lastUpdated: new Date("2026-12-15T20:54:00+09:00"),
         released: new Date("2026-02-08T09:30:00+09:00"),
     },
     version: "v26.30.0",

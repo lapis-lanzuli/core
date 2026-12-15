@@ -12,7 +12,7 @@ export const blogMetadata: Record<string, LzMetadata> = {
         title: "et etiam ultra",
         description: "...and even beyond.",
         tags: ["personal", "website"],
-        dates: { released: "2026-11-11", lastUpdated: "2026-11-11" },
+        dates: { released: "2026-11-11", lastUpdated: "2026-12-15" },
     },
 
     "2026/10/meta-update": {

@@ -155,7 +155,7 @@
 </section>
 
 <section id="bio">
-    <p>a few notes about myself:</p>
+    <p>a few things about myself:</p>
 
     <ul class="spacious">
         <li>
@@ -166,13 +166,9 @@
                         <span class="col bright purple">Lapis Lanzuli</span>,
                         which is roughly pronounced
                         <span class="ipa">/ˈlæpɪs lænˈzʊliː/</span>.
-                    </b>
-                </p>
-
-                <p>
-                    my other names include <span class="col bright purple">
-                        Lanzoor
-                    </span>
+                    </b><br />
+                    my other names include
+                    <span class="col bright purple"> Lanzoor </span>
                     (former name), la peace, Lanzy (<span class="ipa">
                         /ˈlæn.ziː/
                     </span>), Lapis, Lanzuli, lan lan man and Lan Z. Oore.
@@ -194,12 +190,8 @@
             </div>
         </li>
         <li>
-            i'm aroace. <span class="dim">(aromatic asexual)</span>
-        </li>
-        <li>
-            <b>i am from South Korea 🇰🇷!</b> i currently live in a small-ish
-            city located in 📍 Gyeonggi-do.<br />
-            no i am not from North Korea, yes there's a difference.
+            <b>i'm from South Korea 🇰🇷!</b> i currently live in a small-ish city located
+            in Gyeonggi-do.
         </li>
         <li>
             <div class="content">
@@ -219,9 +211,12 @@
                 </p>
             </div>
         </li>
+        <hr />
         <li>
-            <b>my MBTI type is <span class="col bright cyan">INTP</span>.</b> i am
-            the #1 overthinker in korea trust
+            <b>my MBTI type is <span class="col bright cyan">INTP</span>.</b>
+        </li>
+        <li>
+            i'm aroace. <span class="dim">(aromatic asexual)</span>
         </li>
         <li>
             <b>i am <i>EXTREMELY</i> introverted unless i'm online.</b> i have
@@ -271,9 +266,9 @@
     <h1>interests</h1>
 
     <p>
-        <b>as you can probably see i have a LOT of interests.</b> explaining all of
-        them in a long paragraph would be rather unproductive, so instead here's a
-        list of collapsibles of things i'm interested in.
+        <b>i'm interested in... well, <i>quite a few things</i>.</b> explaining all
+        of them in a long paragraph would be rather inefficient, so instead i've organized
+        them into a list of collapsibles.
     </p>
 
     <details id="tech" class="collapsible">
@@ -338,25 +333,24 @@
                     i primarily use SvelteKit for web projects, since it aligns
                     with my coding principles and doesn't have much boilerplate.
                 </b>
-                i also <span class="dim">(unfortunately)</span> have experience
-                with React. i have some experience with backend development as
-                well. i've built
-                <b>
-                    REST APIs, Discord bots, database integrations, and API
-                    systems
-                </b> although most of them have been discontinued due to dismotivation.
+                i also <span class="dim">(unfortunately)</span> have experience with
+                React.
             </p>
 
             <p>
-                <b> i usually write scripts with python and bash. </b>
-                i often make CLI/TUI programs & utilities and automate repetitive
-                tasks, such as making backups and running long commands. i like solving
-                <i>real</i> problems (see <Ia
-                    external
-                    href="https://github.com/lapis-lanzuli/kagipass"
+                although i have some experience with backend development, <span
+                    class="dim"
                 >
-                    kagipass
-                </Ia>)
+                    (i've made discord applications, database integrations, and
+                    API systems)
+                </span> most of my backend projects have been discontinued due to
+                dismotivation.
+            </p>
+
+            <p>
+                <b> i usually write scripts with python and bash/zsh. </b>
+                i often make CLI/TUI programs & utilities and automate repetitive
+                tasks, such as making backups and running long commands.
             </p>
 
             <p>
@@ -457,108 +451,10 @@
                 <b> i play games as a way to just distract myself have fun. </b>
                 i don't really take gaming competitively or seriously, though.
             </p>
-
-            <h2>rhythm games</h2>
-
-            <p>
-                <b>rhythm games are actually my favorite type of games!</b><br
-                />
-                i really don't know why, maybe i just like mashing my keyboard until
-                it breaks?
-            </p>
-
-            <div class="stacks">
-                <div
-                    class="stack"
-                    title="no bro it's not tap tap tap TAP tap it's actually tap tap TAP tap tap"
-                >
-                    A Dance of
-                    <span class="col bright red">Fire</span> and
-                    <span class="col bright blue">Ice</span>
-                </div>
-                ⬩
-                <div
-                    class="stack"
-                    title="click the rhombicosidodecahedrons        to the beat"
-                >
-                    <span class="col bright magenta">osu!</span>
-                </div>
-                ⬩
-                <div class="stack" title="PHENOMENAL game btw. life/changing">
-                    <span style="color: #ff0070">vivid</span>/<span
-                        style="color: #00ffff"
-                    >
-                        stasis
-                    </span>
-                </div>
-            </div>
-
-            <h2>idle games</h2>
-
-            <p>
-                tbf idle games are way too underrated. i like growth&trade; and
-                BIG numbers.
-            </p>
-
-            <div class="stacks">
-                <div
-                    class="stack col bright cyan"
-                    title="haha number go up simulator go brrr"
-                >
-                    Antimatter Dimensions
-                </div>
-                ⬩
-                <div class="stack col bright blue">Cell to Singularity</div>
-                ⬩
-                <div class="stack col bright orange">Idle Slayer</div>
-            </div>
-
-            <h2>platformer games</h2>
-
-            <p>
-                platformer games are really fun to grind and get better at.<br
-                />
-
-                <span class="dim small">
-                    yes, i consider Geometry Dash to be a platformer game.
-                    whatever
-                </span>
-            </p>
-
-            <div class="stacks">
-                <div
-                    class="stack col bright yellow"
-                    title="duh duh duh duh dudududududududu- GEOMETRY DASH *epic drop*"
-                >
-                    Geometry Dash
-                </div>
-                ⬩
-                <div
-                    class="stack col bright red"
-                    title="omg it peak platformer gaem!!"
-                >
-                    Celeste
-                </div>
-            </div>
-
-            <h2>other games</h2>
-
-            <div class="stacks">
-                <div class="stack col green" title="creeper aww mann">
-                    Minecraft
-                </div>
-                ⬩
-                <div
-                    class="stack col bright black"
-                    title="Lan lan man. The sixteenth developer, lying hidden somewhere in this website. The one they call the Ultimate Procrastinator. Watch out for him."
-                >
-                    Danganronpa
-                </div>
-            </div>
         </section>
     </details>
 
-    <details id="making-stuff" class="collapsible">
+    <!-- <details id="making-stuff" class="collapsible">
         <summary> i like making stuff! </summary>
 
         <section class="content">
@@ -570,7 +466,7 @@
                 content once in a blue moon.
             </p>
         </section>
-    </details>
+    </details> -->
 </section>
 
 <section id="trivia">

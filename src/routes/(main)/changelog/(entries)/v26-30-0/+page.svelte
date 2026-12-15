@@ -8,21 +8,17 @@
     <Meta metadata={changelogMetadata["v26-30-0"]} />
 
     <p>
-        <b>welcome to the last update of 2026!</b> after 2027 begins, i plan to focus
-        more on my other projects.
+        <b>welcome to the last update of 2026!</b> after 2027 begins, i plan to
+        focus more on my <i>other</i> projects.
     </p>
 
     <ul class="spacious">
         <li>
             <span class="col bright green">+</span>
             <b>added an obsidian vault.</b> this vault just contains some notes
-            that i take about this website, and thoughts on how i would improve
-            it. you may view it if you wish, it's located at <Ia
-                external
-                href="/source/obsidian"
-            >
-                /source/obsidian
-            </Ia>.
+            that i take and how i could improve this website. if you wish, you
+            may take a look at it. it's located at
+            <Ia external href="/source/obsidian">/source/obsidian</Ia>.
         </li>
         <li>
             <span class="col bright yellow">~</span>
@@ -36,7 +32,7 @@
         </li>
         <li>
             <span class="col bright yellow">~</span>
-            <b>improved the color scheme of panels.</b>
+            <b>improved the color scheme of the panels.</b>
         </li>
         <li>
             <span class="col bright yellow">~</span>
@@ -62,7 +58,7 @@
         <li>
             <span class="col bright yellow">~</span>
             <b>
-                improved style definitions for <code>code</code> and
+                improved the style definitions for <code>code</code> and
                 <kbd>kbd</kbd> elements.
             </b>
         </li>

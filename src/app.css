@@ -39,9 +39,9 @@ html {
 
 body {
     font-family: "JetBrains Mono";
-    font-weight: 300;
+    font-weight: 400;
 
-    line-height: 1.75;
+    line-height: 1.8;
 
     background: black;
     color: var(--text);

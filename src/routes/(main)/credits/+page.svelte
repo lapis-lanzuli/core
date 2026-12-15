@@ -76,7 +76,8 @@
                         href="https://svelte.dev/docs/kit/introduction"
                     >
                         SvelteKit
-                    </Ia>, which is an <i>amazing</i> framework for building web projects!
+                    </Ia>, which is an <i>insanely</i> amazing framework for building
+                    web projects.
                 </li>
                 <li>
                     <Ia external href="https://vscodium.com/">VSCodium</Ia>,
@@ -134,12 +135,17 @@
 
                 <li>
                     <Ia external href="https://porkbun.com/">Porkbun</Ia>, for
-                    the amazing <Ia href="/domains">domains</Ia>.
+                    the <Ia href="/domains">domains</Ia>.
                 </li>
 
                 <li>
                     <Ia external href="https://vercel.com/home/">Vercel</Ia>,
                     for the hosting service.
+                </li>
+
+                <li>
+                    <Ia external href="https://cloudflare.com">Cloudflare</Ia>,
+                    for the hosting service (2)
                 </li>
 
                 <li>and <b>your support</b>! :D</li>
@@ -176,15 +182,6 @@
                     >
                         derukugi
                     </Ia>, for giving amazing feedback on the website.
-                </li>
-                <li>
-                    <Ia
-                        external
-                        href="https://suw-profile.vercel.app/"
-                        title=":OkuuMindBlown:"
-                    >
-                        Suw
-                    </Ia>, for giving direct fixes for the website.
                 </li>
                 <li>
                     <b class="aseancoin" title="filipino RAHHHH">ASEANCoin</b>,

@@ -21,8 +21,10 @@
     <p>
         <b>this blog entry is just me yapping about this update as a whole.</b>
         for the full list of changes i strongly recommend checking out the <Ia
-            href="/changelog/v26-29-0">changelog</Ia
-        > page instead!
+            href="/changelog/v26-29-0"
+        >
+            changelog
+        </Ia> page instead!
     </p>
 
     <p>anyways, here goes nothing...</p>
@@ -32,15 +34,15 @@
     <h2>lapis where the hell were you?!?!?!</h2>
 
     <p>
-        the following is a set of reasons as to why i couldn't update my website
-        recently.
+        the following is a set of reasons as to why i couldn't work on my
+        website.
     </p>
 
     <ul class="spacious">
         <li>
             <div class="content">
                 <p>
-                    <b>i have to... well, study!</b><br />
+                    <b>i had to... well, study!</b><br />
 
                     ..i don't have to explain this do i LMAO
                 </p>
@@ -52,7 +54,7 @@
             </div>
         </li>
         <li>
-            <b>i have <i>other</i> things to work on!</b><br />
+            <b>i had <i>other</i> things to work on!</b><br />
             this includes web projects and videos. although i'm not allowed to reveal
             what they are, they've REALLY been consuming a lot of my time as well.
         </li>
@@ -60,9 +62,9 @@
             <div class="content">
                 <p>
                     <b>...other stuff!</b><br />
-                    if you've read <Ia disabled href="/blog/2026/09/hiatus"
-                        >09/hiatus</Ia
-                    >
+                    if you've read <Ia disabled href="/blog/2026/09/hiatus">
+                        09/hiatus
+                    </Ia>
                     <span class="dim">(now deleted)</span> before then you know exactly
                     what i'm talking about.
                 </p>
@@ -88,43 +90,45 @@
         <b>
             my previous approach was using a very large <code>map.ts</code> file
         </b>
-        that contains the metadata of EVERY file within the website.
+        which contained the metadata of EVERY file within the website.
     </p>
 
     <p>
-        ..very classical lanzoor stuff, i know. <b>
-            mind you this was made <i>only</i> because i wanted breadcrumbs.
-        </b> this quickly snowballed into a very large list of metadata that was both
-        hard and tedious to manage.
+        ..classic lanzoor moment, i know. <b>
+            mind you this system was literally made <i>only</i> because i wanted breadcrumbs.
+        </b> this quickly snowballed into a very large list of metadata that was literally
+        impossible to manage.
     </p>
 
     <p>
-        ...and after thinking for like 2.7 seconds i officially decided that i
-        no longer want breadcrumbs elements. 😭<br />
+        ...and after thinking for like 2.7 seconds i no longer wanted
+        breadcrumbs elements. 😭<br />
         istg they do not fit this website, like, at all.
     </p>
 
     <p>
-        so, as part of this update i opted in for plan B, which is
-        <b
-            >making a reusable header element that, when fed metadata,
-            automatically:</b
-        >
+        so, as part of this update i opted in for plan B, which was
+        <b>
+            making a reusable header element that, when fed metadata,
+            automatically:
+        </b>
     </p>
 
     <ul>
         <li>
             displays basic metadata, as well as navigation tools. <span
-                class="dim">(go back, go forward, ../, etc.)</span
+                class="dim"
             >
+                (go back, go forward, ../, etc.)
+            </span>
         </li>
         <li>applies metadata to the page.</li>
     </ul>
 
     <p>
-        as a result <b
-            >i've ended up making each file export a <code>metadata</code> object,</b
-        >
+        as a result <b>
+            i've ended up making each file export a <code>metadata</code> object,
+        </b>
         whose types are <code>LzMetadata</code>. this has two benefits:
     </p>
 
@@ -133,14 +137,14 @@
             when put in a dedicated <code>.ts</code> file,
             <b>other scripts and pages can easily access the metadata.</b><br />
             <span class="dim">
-                (see any file named <code>metadata.ts</code> within
+                (1. see any file named <code>metadata.ts</code> within
                 <code>src/routes</code>) for a detailed implementation
             </span><br />
-            <i>
-                unfortunately, apparently you can't import directly from <code
-                    >.svelte</code
-                > files.
-            </i> they really should make that a feature!
+            <span class="dim">
+                (2. apparently you can't import directly from <code>
+                    .svelte
+                </code> files. this needs to be a feature istg)
+            </span>
         </li>
         <li>
             <b>you can feed the metadata into other components</b> and automatically
@@ -160,10 +164,10 @@
     </p>
 
     <p>
-        <b
-            >i also reworked the changelog and blog metadata systems to match
-            the new system!</b
-        >
+        <b>
+            i also redesigned the changelog and blog metadata systems to match
+            the new system.
+        </b>
         now that i had the <code>metadata.ts</code> file with metadata exports, i
         removed the previous approach which was using a script to generate a large
         json file of metadata.
@@ -172,10 +176,9 @@
     <hr />
 
     <p>
-        ...anyways, back to the header element. <b
-            >i sketched up a very basic design for the header element using
-            GIMP.</b
-        > here is the drawing:
+        ...anyways, back to the header element. <b>
+            i sketched up a very basic design for the header element using GIMP.
+        </b> here is the drawing:
     </p>
 
     <div class="image-grid">
@@ -220,21 +223,22 @@
         this is because
         <b>maintaining APIs doesn't really make me hAPI </b>.<br />
 
-        <span class="dim small"
-            >........get it??? 🤣😂😂🤣🤣😂🤣😂😂😂😂🤣😂😂😂🤣🤣😂🤣😂😂😂😂</span
-        >
+        <span class="dim small">
+            ........get it??? 🤣😂😂🤣🤣😂🤣😂😂😂😂🤣😂😂😂🤣🤣😂🤣😂😂😂😂
+        </span>
     </p>
 
-    <p>
-        ok, all jokes aside, there are actually so many reasons as to why i
-        decided to ULTRAKILL <code>core-api</code>, but i really don't feel like
-        listing every single one of them. although i am indeed a very passionate
-        yapper, this is not the thing i'm willing to yap about.
-    </p>
+    <p class="dim">that's a terrible joke</p>
 
     <p>
-        <b>to summarize it in three words:</b>
+        ok, there are actually so many reasons as to why i decided to ULTRAKILL <code>
+            core-api
+        </code>, but i really don't feel like listing every single one of them.
+        although i am indeed a very passionate yapper, this is not the thing i'm
+        willing to yap about.
     </p>
+
+    <p>to summarize it in three words:</p>
 
     <ul>
         <li>NextJS</li>
@@ -251,8 +255,8 @@
     </p>
 
     <p>
-        this one i can actually explain the reasons.
-        <b>i decided that i do not want to maintain an organization!</b><br />
+        this one i can actually sort of explain the reason.
+        <b>i decided that i do not want to maintain an organization.</b><br />
     </p>
 
     <p>
@@ -264,11 +268,11 @@
     </p>
 
     <p>
-        <b
-            >i've currently rebranded all accounts related to Lanzaforge
-            <span class="dim"
-                >(which includes Bluesky, PyPI, npmjs and etc.)</span
-            >, and safely migrated all Lanzaforge projects to my accounts.
+        <b>
+            i've currently rebranded all accounts related to Lanzaforge
+            <span class="dim">
+                (which includes Bluesky, PyPI, npmjs and etc.)
+            </span>, and safely migrated all Lanzaforge projects to my accounts.
         </b>
         i also ended up having to delete some of my accounts as well. feel free to
         take them i guess. i genuinely don't care about Lanzaforge anymore
