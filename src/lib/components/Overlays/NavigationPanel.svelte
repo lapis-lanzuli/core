@@ -2,8 +2,9 @@
     import { navigationOverlay } from "#lib/overlays.svelte.js";
     import { onMount } from "svelte";
     import { Ba, Ia } from "../Links";
-    import { formatDateTime } from "#lib";
+    import { formatDateTime, formatDuration } from "#lib";
     import { LzMeta } from "#lib/metadata.ts";
+    import { LzCurrentStatus } from "#lib/status.ts";
 
     onMount(() => {
         const listener = (event: KeyboardEvent) => {
@@ -47,7 +48,7 @@
             <hr />
 
             <nav class="links enable-layout">
-                <h3>⬩ links ⬩</h3>
+                <h3>- links! -</h3>
 
                 <div class="group">
                     <Ia href="/">home</Ia>
@@ -56,6 +57,21 @@
                     <Ia href="/projects">projects</Ia>
                     <Ia href="/docs">documents</Ia>
                     <Ia href="/blog">blog</Ia>
+                </div>
+
+                <h3>- status! -</h3>
+
+                <div class="group">
+                    <p>
+                        <b>Lapis Lanzuli</b>
+                        <span class="dim">
+                            ({formatDuration(LzCurrentStatus.time)} ago)
+                        </span><br />
+                    </p>
+
+                    <p class="status">
+                        {LzCurrentStatus.message}
+                    </p>
                 </div>
 
                 <p class="footer">
@@ -97,7 +113,7 @@
         position: fixed;
         inset: 0 0 0 auto;
         text-align: left;
-        background: var(--panel-bg);
+        background: linear-gradient(to right, rgb(17, 0, 35), black);
         border-left: 3px solid var(--panel-border-light);
         min-width: 40%;
         max-width: 100%;
@@ -137,5 +153,9 @@
         text-align: center;
         opacity: 0.8;
         font-size: 0.8rem;
+    }
+
+    #navigation .panel .status {
+        margin-left: 0.5rem;
     }
 </style>

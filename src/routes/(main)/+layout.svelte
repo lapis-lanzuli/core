@@ -46,7 +46,7 @@
         <p>
             this website is currently loading... this probably shouldn't take
             more than a second!<br />
-            in case this message persists, please try again in a few minutes, or
+            if this message persists, please try again in a few minutes, or
             <Ia href="/contact">get in touch</Ia> with the details.
         </p>
     </div>
@@ -64,14 +64,13 @@
 
 <style>
     #hydration {
-        position: fixed;
-        inset: 0;
-
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
         gap: 2rem;
+
+        padding: 4rem;
 
         width: 100%;
         min-height: 100vh;

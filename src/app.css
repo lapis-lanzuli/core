@@ -74,6 +74,8 @@ hr {
     font-family: "Noto Sans Mono";
     font-weight: 400;
     color: white;
+
+    white-space: nowrap;
 }
 
 .logo .head,
