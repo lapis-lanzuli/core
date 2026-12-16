@@ -1,5 +1,4 @@
 <script lang="ts">
-    import KaTeX from "#lib/components/Math/KaTeX.svelte";
     import { Decimal } from "decimal.js";
 
     type LargeNumber = {
@@ -408,10 +407,9 @@
                 such as <code>MI</code>, <code>MC</code>, and <code>NA</code>.
                 <b>
                     The community version currently supports thousands suffixes
-                    up to <code>QU</code> (quectillion), corresponding to
-                    <KaTeX content={"10^{3 \\times 10^{30} + 3}"} />. Beyond
-                    this point, numbers are displayed without thousands
-                    suffixes. This limit is reached at approximately
+                    up to <code>QU</code> (quectillion). Beyond this point,
+                    numbers are displayed without thousands suffixes. This limit
+                    is reached at approximately
                     <code>1e3e33</code>.
                 </b>
             </p>
