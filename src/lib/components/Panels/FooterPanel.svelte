@@ -89,7 +89,7 @@
                     />
                 </Ba>
 
-                <Ba href="mailto:mail@lanzoor.dev" external>
+                <Ba href="mailto:mail@lapis-lanzuli.dev" external>
                     <img src="/assets/icons/socials/email.svg" alt="Email" />
                 </Ba>
             </div>

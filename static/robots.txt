@@ -1,15 +1,10 @@
-
 User-agent: *
-Disallow: /legacy/
 Disallow: /assets/
 Disallow: /blog/
-Disallow: /testing/
+Disallow: /docs/
 Disallow: /test/
 
-# panic routes (might save my ass when i actually accidentally push these)
-
+User-agent: *
 Disallow: /private/
-Disallow: /admin/
 Disallow: /.git/
 Disallow: /.env
-Disallow: /arg/
