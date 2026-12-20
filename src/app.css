@@ -217,3 +217,9 @@ button:not(.initial) {
 .hidden {
     display: none !important;
 }
+
+.hoverable {
+    cursor: help;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+}

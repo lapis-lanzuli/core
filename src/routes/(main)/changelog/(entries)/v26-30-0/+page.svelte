@@ -32,11 +32,11 @@
         </li>
         <li>
             <span class="col bright yellow">~</span>
-            <b>improved the color scheme of the panels.</b>
+            <b>improved color scheme of the panels.</b>
         </li>
         <li>
             <span class="col bright yellow">~</span>
-            <b>redesigned the hydration screen.</b> now, instead of it being a boring
+            <b>redesigned hydration screen.</b> now, instead of it being a boring
             ol' loading screen, it shows a cooler background.
         </li>
         <li>
@@ -58,13 +58,13 @@
         <li>
             <span class="col bright yellow">~</span>
             <b>
-                improved the style definitions for <code>code</code> and
+                improved style definitions for <code>code</code> and
                 <kbd>kbd</kbd> elements.
             </b>
         </li>
         <li>
             <span class="col bright yellow">~</span>
-            <b>improved the <code>LzMeta</code> metadata format.</b>
+            <b>improved <code>LzMeta</code> metadata format.</b>
         </li>
     </ul>
 </section>

@@ -1,82 +1,59 @@
 <section>
-    <h1>Changelog Conventions</h1>
+    <h1>changelog conventions</h1>
 
-    <h2>Naming Conventions for Changes</h2>
-
-    <h3>Change Writing Conventions</h3>
+    <h2>change naming conventions</h2>
 
     <p>
-        Changes are written in <b>the past tense</b> rather than the imperative mood
-        commonly used in Git commits. This improves readability for visitors who are
-        not familiar with development workflows.
+        changes are written in <b>the past tense</b> rather than the imperative mood
+        commonly used in git commits. i think this fits a website more.
     </p>
 
     <p>
-        Each change entry ends with a period (<code>.</code>).
+        oh yeah, change entries are full sentences, which means that they always
+        end with a period (<code>.</code>)!
     </p>
 
-    <h3>Change Order</h3>
-
     <p>
-        Changes are generally ordered from the most significant to the least
-        significant.
+        <i>
+            when referring to a feature within the website, <code>the</code> is usually
+            omitted, although it may be used in appropriate contexts.
+        </i>
     </p>
 
-    <h2>Change Prefixes</h2>
+    <p>
+        changes are <i>generally</i> ordered from the most significant to the least
+        significant within each prefix section.
+    </p>
+
+    <h2>change prefixes</h2>
 
     <p>
-        <b>Every change is prefixed with a symbol indicating what happened.</b>
-        Please note that colors may be different depending on the website.
+        <b>changes are prefixed with a symbol indicating what happened.</b>
     </p>
 
     <ul>
         <li>
-            <b>A purple f</b>
+            <b>a purple f</b>
             (<span class="col bright purple">ƒ</span>) indicates that an issue
             has been fixed.
         </li>
 
         <li>
-            <b>A green plus sign</b>
+            <b>a green plus sign</b>
             (<span class="col bright green">+</span>) indicates that something
             has been added.
         </li>
 
         <li>
-            <b>A yellow tilde</b>
+            <b>a yellow tilde</b>
             (<span class="col bright yellow">~</span>) indicates that something
             has been changed or improved.
         </li>
 
         <li>
-            <b>A red minus sign</b>
+            <b>a red minus sign</b>
             (<span class="col bright red">-</span>) indicates that something has
             been removed.
         </li>
-
-        <li>
-            In some cases, a blue
-            <span class="col bright blue">p</span>
-            may appear after the symbol. This means the change is provisional and
-            may be reverted in the future.
-        </li>
-
-        <li>
-            In some cases, an orange
-            <span class="col bright orange">i</span> may appear after the symbol.
-            This means the change is internal and does not affect the user experience.
-        </li>
     </ul>
-
-    <blockquote class="warning">
-        <b class="col bright yellow">
-            Please note that change prefixes are only intended as a quick
-            summary of a change.
-        </b>
-        They are subjective and may not fully describe everything included in an update.
-        <b
-            >For example, an entry marked with a plus sign may also contain
-            modifications to existing features.</b
-        >
-    </blockquote>
 </section>

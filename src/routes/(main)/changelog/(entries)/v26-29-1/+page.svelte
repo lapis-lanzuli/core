@@ -15,25 +15,25 @@
     <ul>
         <li>
             <span class="col bright yellow">~</span>
-            <b>improved the metadata date system!</b> now, all date objects
-            <span class="dim"
-                >(such as last updated, published, released, etc.)</span
-            >
+            <b>improved metadata date system!</b> now, all date objects
+            <span class="dim">
+                (such as last updated, published, released, etc.)
+            </span>
             are stored in a separate
             <code>dates</code> object. yes, this does mean that i had to go through
             every file and implement this lmao
         </li>
         <li>
             <span class="col bright yellow">~</span>
-            improved design of the <Ia href="/credits">credits</Ia> page.
+            improved design of <Ia href="/credits">credits page</Ia>.
         </li>
         <li>
             <span class="col bright yellow">~</span>
-            improved design of the navigation panel.
+            improved design of navigation panel.
         </li>
         <li>
             <span class="col bright purple">ƒ</span>
-            fixed the discord link username.
+            fixed discord link username.
         </li>
     </ul>
 </section>

@@ -90,10 +90,10 @@
 
         <ul>
             <li>
-                <Ia href="/domains">Domain information</Ia>
+                <Ia href="/domains">domain information</Ia>
             </li>
             <li>
-                <Ia href="/contact">Contact methods</Ia>
+                <Ia href="/contact">contact methods</Ia>
             </li>
         </ul>
     </div>

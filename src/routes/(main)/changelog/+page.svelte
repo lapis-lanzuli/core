@@ -68,7 +68,7 @@
         );
 
         if (!entry) {
-            status = `sorry, i couldn't find a version named ${searchQuery}. please try again!`;
+            status = `sorry, i couldn't find a version named '${searchQuery}'. please try again!`;
             return;
         }
 
@@ -91,7 +91,7 @@
 
     <p>
         for the changelog conventions, please refer to
-        <Ia href="/changelog/conventions">this article</Ia>!
+        <Ia href="/changelog/conventions">this document</Ia>!
     </p>
 
     <blockquote class="warning">
@@ -129,8 +129,7 @@
     </div>
 
     <p>
-        <b>found {entries.length} changelog entries!</b> yes, this list is automatically
-        generated. how cool!
+        <b>found {entries.length} changelog entries!</b>
     </p>
 
     {#each groups as group}
@@ -164,19 +163,15 @@
 </section>
 
 <style>
-    .search-options {
-        margin: 2em auto;
-    }
-
     .search-options .search-bar {
         display: flex;
-        justify-content: center;
+        justify-content: flex-start;
         align-items: stretch;
         gap: 0;
     }
 
     .search-options .search-bar input {
-        width: 750px;
+        width: 50rem;
     }
 
     .search-options .search-bar button {

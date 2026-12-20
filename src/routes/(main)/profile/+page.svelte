@@ -179,15 +179,26 @@
             <div class="content">
                 <p>
                     <b>
-                        my pronouns are <b class="col bright purple">
-                            they/she
-                        </b>.
+                        i'm nonbinary and <span
+                            class="hoverable"
+                            title="aromatic asexual"
+                        >
+                            aroace
+                        </span>.
                     </b>
-                    since these are just pronouns that i'm the most comfortable with,
-                    feel free to use
-                    <span class="col bright red">any/all</span>.
                 </p>
             </div>
+        </li>
+        <li>
+            <p>
+                <b>
+                    my pronouns are
+                    <span class="col bright purple"> they/she </span>.
+                </b><br />
+                since these are just pronouns that i'm the most comfortable with,
+                feel free to use
+                <span class="col bright red">any/all</span>.
+            </p>
         </li>
         <li>
             <b>i'm from South Korea 🇰🇷!</b> i currently live in a small-ish city located
@@ -214,9 +225,6 @@
         <hr />
         <li>
             <b>my MBTI type is <span class="col bright cyan">INTP</span>.</b>
-        </li>
-        <li>
-            i'm aroace. <span class="dim">(aromatic asexual)</span>
         </li>
         <li>
             <b>i am <i>EXTREMELY</i> introverted unless i'm online.</b> i have

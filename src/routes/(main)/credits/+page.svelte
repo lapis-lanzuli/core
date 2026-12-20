@@ -9,7 +9,7 @@
         (Date.now() - LzMeta.dates.released.getTime()) / 86_400_000,
     );
 
-    const createdDiff = formatDuration(LzMeta.dates.released);
+    const createdDiff = formatDuration(LzMeta.dates.released, new Date(), true);
 
     const updatedDiff = formatDuration(LzMeta.dates.lastUpdated);
 
@@ -238,6 +238,8 @@
             rgba(0, 0, 0, 0.25) 0%,
             rgb(14, 1, 32) 100%
         );
+
+        padding: 0 2rem;
     }
 
     #roll h1,

@@ -42,7 +42,11 @@ export function addMonths(date: Date, months: number): Date {
     return result;
 }
 
-export function formatDuration(from: Date, to: Date = new Date()): string {
+export function formatDuration(
+    from: Date,
+    to: Date = new Date(),
+    full: boolean = false,
+): string {
     if (from.getTime() > to.getTime()) {
         [from, to] = [to, from];
     }
@@ -75,6 +79,16 @@ export function formatDuration(from: Date, to: Date = new Date()): string {
         [hours, "hour"],
         [minutes, "minute"],
     ] as const;
+
+    if (!full) {
+        for (const unit of UNITS) {
+            if (unit[0] > 0) {
+                return `${unit[0]} ${unit[1]}${unit[0] !== 1 ? "s" : ""}`;
+            }
+        }
+
+        return "now";
+    }
 
     const result = UNITS.filter(([value]) => value > 0).map(
         ([value, unit]) => `${value} ${unit}${value !== 1 ? "s" : ""}`,

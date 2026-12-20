@@ -76,20 +76,25 @@
                 </b>
             </p>
         </li>
-        <!-- <li>
+        <li>
             <h3>
-                Reddit -
+                reddit -
 
-                <Ia href="https://www.reddit.com/user/lapis-lanzuli/" external>
-                    u/lapis-lanzuli
+                <Ia href="https://www.reddit.com/user/lapislanzuli/" external>
+                    u/lapislanzuli
                 </Ia>
             </h3>
 
             <p>
-                this is like an alternate contact method. use this if my Discord
-                somehow gets hacked or something.
+                this is like an alternate contact method. use this if my discord
+                gets hacked or something.<br />
+                although i do own <code>u/lapis-lanzuli</code>, it was
+                terminated for
+                <span class="hoverable" title="REDDIT WHAT DID I EVEN DO.">
+                    some unknown reason
+                </span>.
             </p>
-        </li> -->
+        </li>
     </ul>
 
     <blockquote class="warning">

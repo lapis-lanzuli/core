@@ -11,12 +11,12 @@
                 <h2>general stuff</h2>
                 <a href="/">home</a>
                 <a href="/profile">profile</a>
-                <a href="/map">site map</a>
+                <a href="/status">status</a>
             </div>
             <div class="group">
                 <h2>projects</h2>
                 <a href="/projects">projects</a>
-                <a href="/tools">tools</a>
+                <!-- <a href="/tools">tools</a> -->
                 <Ia href="/projects/videos" external>videos</Ia>
             </div>
             <div class="group">
@@ -60,36 +60,59 @@
 
         <div id="footer" class="enable-layout">
             <div id="connections">
-                <Ba href="https://www.discord.com" external>
+                <!-- fake Ba element go brr -->
+                <div class="-ba hoverable" title="username @lapis_lanzuli">
                     <img
                         src="/assets/icons/socials/discord.svg"
                         alt="Discord"
                     />
+                </div>
+
+                <Ba
+                    href="https://www.reddit.com/user/lapislanzuli/"
+                    external
+                    class="hoverable"
+                    title="username @lapislanzuli"
+                >
+                    <img src="/assets/icons/socials/reddit.svg" alt="Reddit" />
                 </Ba>
 
-                <!-- <Ba href="https://www.reddit.com/user/lapis-lanzuli/" external>
-                    <img src="/assets/icons/socials/reddit.svg" alt="Reddit" />
-                </Ba> -->
-
-                <Ba href="https://github.com/lapis-lanzuli" external>
+                <Ba
+                    href="https://github.com/lapis-lanzuli"
+                    external
+                    class="hoverable"
+                    title="username lapis-lanzuli"
+                >
                     <img src="/assets/icons/socials/github.svg" alt="GitHub" />
                 </Ba>
 
                 <Ba
                     href="https://steamcommunity.com/id/lapis-lanzuli/"
                     external
+                    class="hoverable"
+                    title="username lapis-lanzuli | account name Lanzoor13 (yes, it's pretty old)"
                 >
                     <img src="/assets/icons/socials/steam.svg" alt="steam" />
                 </Ba>
 
-                <Ba href="https://www.youtube.com/@lanzoormakesvideos" external>
+                <Ba
+                    href="https://www.youtube.com/@lapis-lanzuli"
+                    external
+                    class="hoverable"
+                    title="username @lapis-lanzuli"
+                >
                     <img
                         src="/assets/icons/socials/youtube.svg"
                         alt="YouTube"
                     />
                 </Ba>
 
-                <Ba href="mailto:mail@lapis-lanzuli.dev" external>
+                <Ba
+                    href="mailto:mail@lapis-lanzuli.dev"
+                    external
+                    class="hoverable"
+                    title="mail@lapis-lanzuli.dev | visit /contact for more details"
+                >
                     <img src="/assets/icons/socials/email.svg" alt="Email" />
                 </Ba>
             </div>
