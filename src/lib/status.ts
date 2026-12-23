@@ -5,6 +5,10 @@ export type LzStatus = {
 
 export const LzStatusList: LzStatus[] = [
     {
+        time: new Date("2026-12-23T12:14:00+09:00"),
+        message: "remember to pnpm audit",
+    },
+    {
         time: new Date("2026-12-20T14:54:00+09:00"),
         message: "'isstderratty'",
     },
