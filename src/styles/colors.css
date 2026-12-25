@@ -43,71 +43,54 @@
 .col.black {
     color: var(--black) !important;
 }
-
 .col.bright.black {
     color: var(--bright-black) !important;
 }
-
 .col.red {
     color: var(--red) !important;
 }
-
 .col.bright.red {
     color: var(--bright-red) !important;
 }
-
 .col.orange {
     color: var(--orange) !important;
 }
-
 .col.bright.orange {
     color: var(--bright-orange) !important;
 }
-
 .col.yellow {
     color: var(--yellow) !important;
 }
-
 .col.bright.yellow {
     color: var(--bright-yellow) !important;
 }
-
 .col.green {
     color: var(--green) !important;
 }
-
 .col.bright.green {
     color: var(--bright-green) !important;
 }
-
 .col.cyan {
     color: var(--cyan) !important;
 }
-
 .col.bright.cyan {
     color: var(--bright-cyan) !important;
 }
-
 .col.blue {
     color: var(--blue) !important;
 }
-
 .col.bright.blue {
     color: var(--bright-blue) !important;
 }
-
 .col.purple {
     color: var(--purple) !important;
 }
-
 .col.bright.purple {
     color: var(--bright-purple) !important;
 }
-
 .col.magenta {
     color: var(--magenta) !important;
 }
-
 .col.bright.magenta {
     color: var(--bright-magenta) !important;
 }
@@ -116,7 +99,30 @@
     text-shadow: 0 0 1rem
         oklch(from currentColor calc(l * 0.7) calc(c * 2) calc(h + 10)) !important;
 }
+
 .highlight {
     background: rgba(255, 255, 100, 0.85);
     color: #111;
+}
+
+:root {
+    --panel-border: rgb(93, 75, 133);
+    --panel-border-light: rgb(221, 200, 255);
+}
+
+:root {
+    --accent-strong: rgb(125, 50, 255);
+    --accent-strong-dark: rgb(90, 0, 208);
+    --accent-strong-border: rgb(130, 99, 188);
+    --accent-strong-border-light: rgb(221, 200, 255);
+    --accent-strong-bg: rgb(9, 0, 20);
+    --accent-strong-bg-light: rgb(12, 0, 25);
+
+    --accent-component-border-dark: rgb(76, 38, 120);
+    --accent-component-border: rgb(106, 69, 184);
+    --accent-component-border-light: rgb(150, 100, 255);
+    --accent-component-bg-dark: rgb(10, 0, 20);
+    --accent-component-bg: rgb(20, 0, 40);
+    --accent-component-bg-light: rgb(37, 12, 65);
+    --accent-component-text: rgb(216, 198, 255);
 }

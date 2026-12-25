@@ -114,10 +114,8 @@
         max-height: var(--top-panel-max-height);
 
         z-index: 2147483647;
-        background: var(--panel-bg);
-        border-bottom: 3px solid var(--panel-border);
-
-        backdrop-filter: blur(4px);
+        background: var(--accent-strong-bg);
+        border-bottom: 3px solid var(--accent-strong-border);
 
         color: #ccc;
 

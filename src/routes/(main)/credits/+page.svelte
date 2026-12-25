@@ -3,7 +3,7 @@
     import Meta from "#lib/components/Meta.svelte";
     import { Ba, Ia } from "#lib/components/Links/index.js";
     import { LzMeta, type LzMetadata } from "#lib/metadata.js";
-    import { formatDuration } from "#lib";
+    import { formatDateTime, formatDuration } from "#lib";
 
     const createdDiffDays = Math.floor(
         (Date.now() - LzMeta.dates.released.getTime()) / 86_400_000,
@@ -53,14 +53,18 @@
             <div>
                 <h2>days since creation</h2>
 
-                <h1 class="created">{createdDiffDays} days</h1>
-                <h2 class="created-small">{createdDiff}</h2>
+                <h1 class="created hoverable" title={createdDiff}>
+                    {createdDiffDays} days
+                </h1>
             </div>
 
             <div>
                 <h2>time since last update</h2>
 
-                <h1 class="updated">
+                <h1
+                    class="updated hoverable"
+                    title={formatDateTime(LzMeta.dates.lastUpdated)}
+                >
                     {updatedDiff}
                 </h1>
             </div>
@@ -255,21 +259,6 @@
     #roll .updated {
         font-weight: bold;
         font-size: 4rem;
-    }
-
-    #roll .created-small {
-        background: linear-gradient(
-            45deg,
-            hsl(0, 100%, 70%) 0%,
-            hsl(90, 100%, 70%) 25%,
-            hsl(180, 100%, 70%) 50%,
-            hsl(270, 100%, 70%) 75%,
-            hsl(360, 100%, 70%) 100%
-        );
-
-        background-clip: text;
-        -webkit-background-clip: text;
-        color: transparent;
     }
 
     #roll .updated {

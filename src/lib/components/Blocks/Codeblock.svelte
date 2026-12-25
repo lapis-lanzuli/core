@@ -106,5 +106,6 @@
 
         background: transparent;
         font-size: 0.8rem;
+        border: none;
     }
 </style>

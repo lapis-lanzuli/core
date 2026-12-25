@@ -36,7 +36,7 @@
 
             <div class="separator"></div>
 
-            <h2>Internal error</h2>
+            <h2>internal error</h2>
         </header>
 
         <p>
@@ -53,8 +53,9 @@
 
         {#if is5xxPreview}
             <p class="dim">
-                you're currently previewing this error page on <code>/5xx</code
-                >.<br />
+                you're currently previewing this error page on <code>
+                    /5xx
+                </code>.<br />
                 <b>the error did not actually happen.</b>
             </p>
         {/if}
@@ -72,12 +73,12 @@
 
             <div class="separator"></div>
 
-            <h2>Page not found</h2>
+            <h2>page not found</h2>
         </header>
 
         <p>
             <b>
-                sorry, we couldn't find a resource located at
+                sorry, i couldn't find a resource located at
                 <span class="col bright green">'{attemptedPath}'</span>!
             </b><br />
             the file might have been changed, moved or removed.
@@ -85,8 +86,10 @@
 
         <p>
             try using the navigation panels above and below. you may also <Ia
-                href={attemptedPath}>try again</Ia
-            >.<br />
+                href={attemptedPath}
+            >
+                try again
+            </Ia>.<br />
             if you believe this is a mistake, feel free to
             <Ia href="/contact">get in touch</Ia>.
         </p>
@@ -96,8 +99,8 @@
 <style lang="css">
     #error-404 {
         background:
-            radial-gradient(circle, rgba(100, 0, 255, 0.15), transparent 60%),
-            radial-gradient(circle, rgba(220, 50, 255, 0.12), transparent 55%);
+            radial-gradient(circle, rgba(100, 0, 255, 0.1), transparent 60%),
+            radial-gradient(circle, rgba(220, 50, 255, 0.1), transparent 55%);
 
         background-size:
             200% 200%,
@@ -188,10 +191,6 @@
                 0% 0%,
                 100% 100%;
         }
-    }
-
-    section {
-        text-shadow: 4px 4px 1px color-mix(in oklch, currentColor, black 60%);
     }
 
     section header {

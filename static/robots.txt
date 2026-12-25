@@ -3,8 +3,4 @@ Disallow: /assets/
 Disallow: /blog/
 Disallow: /docs/
 Disallow: /test/
-
-User-agent: *
-Disallow: /private/
-Disallow: /.git/
-Disallow: /.env
+Allow: /docs/shitter/

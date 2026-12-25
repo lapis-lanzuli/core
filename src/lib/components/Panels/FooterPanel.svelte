@@ -132,8 +132,9 @@
 
 <style lang="css">
     #footer-panel {
+        z-index: 2147483647;
         padding: auto 10%;
-        border-top: 3px solid var(--panel-border);
+        border-top: 3px solid var(--accent-strong-border);
 
         display: flex;
         flex-direction: column;
@@ -150,8 +151,8 @@
 
     #footer-panel #navigation {
         padding: 4em;
-        border-bottom: 3px solid var(--panel-border);
-        background: var(--panel-bg);
+        border-bottom: 3px solid var(--accent-strong-border);
+        background: var(--accent-strong-bg);
     }
 
     #footer-panel #navigation nav {
@@ -177,11 +178,11 @@
         margin: 0.25em 0 0.5em 0;
         font-family: "JetBrains Mono";
         font-size: 1.1em;
-        color: rgb(123, 61, 255);
+        color: var(--accent-strong);
     }
 
     #footer-panel #bottom {
-        background: radial-gradient(circle at 50% -25%, #0e0022 0%, #000 100%);
+        background: var(--accent-strong-bg);
     }
 
     #footer-panel #connections {

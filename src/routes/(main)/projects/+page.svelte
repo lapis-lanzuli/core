@@ -1,6 +1,6 @@
 <script lang="ts">
     import Note from "#lib/components/IconBlocks/Note.svelte";
-    import { Ia } from "#lib/components/Links/index.js";
+    import { Ba } from "#lib/components/Links/index.js";
     import Meta from "#lib/components/Meta.svelte";
     import type { LzMetadata } from "#lib/metadata.js";
 
@@ -33,131 +33,87 @@
 
     <div id="container">
         <div class="project">
-            <h1>core</h1>
+            <Ba href="/">
+                <h1>core</h1>
+            </Ba>
 
-            <p class="description">source code for lapis-lanzuli.dev</p>
+            <p>source code for lapis-lanzuli.dev</p>
 
-            <div class="information">
-                <div class="data">
-                    <div class="tag frontend">frontend</div>
-                    <div class="tag webpage">webpage</div>
-                    <div class="status complete">complete</div>
-                </div>
-
-                <div class="links">
-                    links:
-
-                    <Ia href="/">project</Ia>
-                    <Ia href="/changelog">changelog</Ia>
-                    <Ia href="/source" external>source</Ia>
-                </div>
+            <div class="tags">
+                <div class="tag">website</div>
+                <div class="tag">svelte</div>
             </div>
         </div>
 
         <div class="project">
-            <h1>core-archive</h1>
+            <Ba href="https://archive.lapis-lanzuli.dev" external>
+                <h1>core-archive</h1>
+            </Ba>
 
-            <p class="description">
+            <p>
                 an archive / alternative website containing projects and works
                 that do not belong to the main website
             </p>
 
-            <div class="information">
-                <div class="data">
-                    <div class="tag frontend">frontend</div>
-                    <div class="tag webpage">webpage</div>
-                    <div class="status complete">complete</div>
-                </div>
-
-                <div class="links">
-                    links:
-
-                    <Ia href="https://archive.lapis-lanzuli.dev" external>
-                        project
-                    </Ia>
-                    <Ia
-                        href="https://github.com/lapis-lanzuli/core-archive"
-                        external
-                    >
-                        source
-                    </Ia>
-                </div>
+            <div class="tags">
+                <div class="tag">website</div>
+                <div class="tag">svelte</div>
             </div>
         </div>
 
         <div class="project">
-            <h1>kagipass</h1>
+            <Ba href="https://github.com/lapis-lanzuli/kagipass" external>
+                <h1>kagipass</h1>
+            </Ba>
 
-            <p class="description">
+            <p>
                 generate deterministic, strong passwords using the kagipass
                 algorithm
             </p>
 
-            <div class="information">
-                <div class="data">
-                    <div class="tag program">program</div>
-                    <div class="tag cli">cli</div>
-                    <div class="status wip">wip</div>
-                </div>
-
-                <div class="links">
-                    links:
-
-                    <Ia
-                        href="https://github.com/lapis-lanzuli/kagipass"
-                        external
-                    >
-                        source
-                    </Ia>
-                </div>
+            <div class="tags">
+                <div class="tag">cli</div>
+                <div class="tag">python</div>
             </div>
         </div>
 
         <div class="project">
-            <h1>la-peace-grub</h1>
+            <Ba href="https://incremental-wiki.lapis-lanzuli.dev" external>
+                <h1>inCremental</h1>
+            </Ba>
 
-            <p class="description">funni grub theme thingamabob</p>
+            <p>a short incremental game written in C</p>
 
-            <div class="information">
-                <div class="data">
-                    <div class="tag misc">misc</div>
-                    <div class="status complete">complete</div>
-                </div>
-
-                <div class="links">
-                    links:
-
-                    <Ia
-                        href="https://github.com/lapis-lanzuli/la-peace-grub"
-                        external
-                    >
-                        source
-                    </Ia>
-                </div>
+            <div class="tags">
+                <div class="tag">game</div>
+                <div class="tag">incremental</div>
             </div>
         </div>
 
         <div class="project">
-            <h1>BHOJ <span class="dim">(Bro Had One Job)</span></h1>
+            <Ba href="https://github.com/lapis-lanzuli/la-peace-grub" external>
+                <h1>la-peace-grub</h1>
+            </Ba>
 
-            <p class="description">
-                an esoteric programming language compiler written in python
-            </p>
+            <p>funni grub theme thingamabob</p>
 
-            <div class="information">
-                <div class="data">
-                    <div class="tag program">program</div>
-                    <div class="tag cli">cli</div>
-                    <div class="status complete">complete</div>
-                </div>
+            <div class="tags">
+                <div class="tag">misc</div>
+                <div class="tag">theme</div>
+            </div>
+        </div>
 
-                <div class="links">
-                    links:
+        <div class="project">
+            <Ba href="https://github.com/lapis-lanzuli/BHOJ" external>
+                <h1>BHOJ <span class="dim">(Bro Had One Job)</span></h1>
+            </Ba>
 
-                    <Ia href="https://github.com/lapis-lanzuli/BHOJ" external>
-                        source
-                    </Ia>
-                </div>
+            <p>an esoteric programming language compiler written in python</p>
+
+            <div class="tags">
+                <div class="tag">misc</div>
+                <div class="tag">cli</div>
+                <div class="tag">lang</div>
             </div>
         </div>
     </div>
@@ -184,7 +140,7 @@
 
         padding: 2em;
 
-        background: rgb(6, 2, 11);
+        background: black;
         border-bottom: var(--border);
 
         transition: 500ms ease;
@@ -201,83 +157,37 @@
         font-size: 1.5rem;
     }
 
-    .project .information {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.5em;
-    }
-    .project .data {
+    .project .tags {
         display: flex;
         flex-wrap: wrap;
-        gap: 1em;
-
-        font-size: 0.8em;
-        font-weight: 600;
-        text-shadow: 0 0 20px
-            oklch(from currentColor calc(l * 0.7) calc(c * 2) calc(h + 10));
+        gap: 1rem;
+        font-size: 0.8rem;
     }
 
-    .project .tag::before {
-        content: ">_ ";
-        color: #555;
-        text-shadow: none;
+    .project .tags .tag {
+        padding: 0.25rem 1rem;
+        border-radius: 2147483647px;
+        user-select: none;
+
+        border: 2px solid var(--accent-component-border);
+        color: var(--accent-component-text);
+        background: var(--accent-component-bg);
     }
 
-    .project .status::before {
-        content: "//";
-        color: #777;
-        text-shadow: none;
+    .project .tags .tag:hover {
+        cursor: pointer;
+        background: var(--accent-component-bg-light);
     }
 
-    .tag.backend {
-        color: var(--bright-orange);
-    }
-    .tag.frontend {
-        color: var(--bright-green);
-    }
-    .tag.webpage {
-        color: var(--bright-cyan);
-    }
-    .tag.program {
-        color: var(--bright-purple);
-    }
-    .tag.cli {
-        color: var(--bright-magenta);
-    }
-    .tag.misc {
-        color: var(--bright-red);
-    }
-
-    .status.complete {
-        color: var(--bright-green);
-    }
-    .status.wip {
-        color: var(--bright-yellow);
-    }
-
-    .project .links {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        column-gap: 1em;
-        row-gap: 0.5em;
-        max-width: 25em;
-    }
-
-    .project .links :global(a) {
+    .project :global(.-ba h1) {
         color: white;
-        transition: 200ms ease;
     }
 
-    .project .links :global(a):hover {
-        text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
-    }
+    .project :global(.-ba h1):hover {
+        text-decoration: underline;
+        text-decoration-style: dotted;
 
-    @media (max-width: 768px) {
-        .project .description,
-        .project .links {
-            max-width: none;
-        }
+        color: var(--bright-purple);
+        text-decoration-color: var(--purple);
     }
 </style>

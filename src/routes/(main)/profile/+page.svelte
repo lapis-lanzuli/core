@@ -110,7 +110,7 @@
             list = triviaList;
         }
 
-        trivia = pickRandom(list);
+        trivia = pickRandom(list)!;
     }
 
     let trivia = $state("");

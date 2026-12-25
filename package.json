@@ -25,6 +25,7 @@
     },
     "dependencies": {
         "decimal.js": "^10.6.0",
+        "katex": "^0.19.1",
         "shiki": "^4.6.0"
     },
     "imports": {

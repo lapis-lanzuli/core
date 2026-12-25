@@ -10,7 +10,7 @@ export function randInt(min: number, max: number): number {
     return Math.floor(Math.random() * (max - min + 1)) + min;
 }
 
-export function pickRandom<const T>(array: readonly T[]): T {
+export function pickRandom<const T>(array: readonly T[]): T | undefined {
     return array[Math.floor(Math.random() * array.length)];
 }
 
@@ -19,9 +19,12 @@ export function shuffle<T>(array: T[]): T[] {
 }
 
 export function formatDateTime(date: Date, timezone: string = "Asia/Seoul") {
-    return date.toLocaleDateString("en-CA", {
-        timeZone: timezone,
-    });
+    return date
+        .toLocaleString("sv-SE", {
+            timeZone: timezone,
+            hour12: false,
+        })
+        .replaceAll(" ", "T");
 }
 
 export function addMonths(date: Date, months: number): Date {
