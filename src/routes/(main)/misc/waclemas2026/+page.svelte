@@ -178,9 +178,6 @@
     }
 
     .xmas > section:hover {
-        transform: rotateY(360deg);
-        transform-style: preserve-3d;
-
         background: black;
         box-shadow:
             inset 0 0 100px rgba(255, 255, 255, 0.5),

@@ -134,7 +134,7 @@
     #footer-panel {
         z-index: 2147483647;
         padding: auto 10%;
-        border-top: 3px solid var(--accent-strong-border);
+        border-top: 3px solid var(--accent-80);
 
         display: flex;
         flex-direction: column;
@@ -151,8 +151,8 @@
 
     #footer-panel #navigation {
         padding: 4em;
-        border-bottom: 3px solid var(--accent-strong-border);
-        background: var(--accent-strong-bg);
+        border-bottom: 3px solid var(--accent-80);
+        background: var(--accent-5);
     }
 
     #footer-panel #navigation nav {
@@ -178,11 +178,10 @@
         margin: 0.25em 0 0.5em 0;
         font-family: "JetBrains Mono";
         font-size: 1.1em;
-        color: var(--accent-strong);
     }
 
     #footer-panel #bottom {
-        background: var(--accent-strong-bg);
+        background: var(--accent-5);
     }
 
     #footer-panel #connections {

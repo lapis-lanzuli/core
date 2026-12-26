@@ -207,21 +207,21 @@ details.collapsible > summary {
     padding: 0.5rem 1rem;
     border-radius: 5px;
 
-    background: var(--accent-component-bg-dark);
-    border: 0.1rem solid var(--accent-component-border-dark);
+    background: var(--accent-d5);
+    border: 0.1rem solid var(--accent-d20);
     border-radius: 0.25rem;
 
     font-size: 1.1em;
 }
 
 details.collapsible > summary:hover {
-    background: var(--accent-component-bg);
-    border-color: var(--accent-component-border-light);
+    background: var(--accent-d10);
+    border-color: var(--accent-d70);
     font-weight: 600;
 }
 
 details.collapsible[open] > summary {
-    background: var(--accent-component-bg-light);
+    background: var(--accent-d20);
     font-weight: 600;
 }
 

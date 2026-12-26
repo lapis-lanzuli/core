@@ -113,12 +113,8 @@
         position: fixed;
         inset: 0 0 0 auto;
         text-align: left;
-        background: linear-gradient(
-            to right,
-            var(--accent-strong-bg-light),
-            black
-        );
-        border-left: 3px solid var(--accent-strong-border);
+        background: linear-gradient(to right, var(--accent-5), black);
+        border-left: 3px solid var(--accent-80);
         min-width: 40%;
         max-width: 100%;
 
@@ -148,9 +144,9 @@
         flex-direction: column;
         align-items: flex-start;
 
-        background: var(--accent-component-bg);
+        background: var(--accent-d10);
         padding: 2rem;
-        border: 2px solid var(--accent-component-border);
+        border: 2px solid var(--accent-d50);
     }
 
     #navigation .panel .footer {

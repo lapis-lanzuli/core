@@ -13,14 +13,14 @@ kbd {
 } */
 
 code {
-    background: rgb(33, 7, 52);
-    color: rgb(221, 195, 255);
-    border: 1px solid rgb(190, 140, 255);
+    background: var(--accent-10);
+    color: var(--accent-85);
+    border: 1px solid var(--accent-90);
 }
 
 kbd {
-    background: rgb(17, 0, 28);
-    color: rgb(236, 222, 255);
+    background: var(--accent-10);
+    color: var(--accent-85);
 }
 
 a.-ba,
@@ -31,8 +31,9 @@ a.plain {
 }
 
 a:not(.-ba) {
-    text-decoration: none;
-    display: inline-block;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-decoration-color: #777;
 
     color: #aaa;
 
@@ -40,21 +41,26 @@ a:not(.-ba) {
 }
 
 a:not(.-ba):hover {
-    text-decoration: underline;
+    text-decoration-color: #555;
+
     color: #777;
 }
 
 a.-ia:not(.keep-color) {
-    color: var(--bright-purple);
+    text-decoration-color: var(--accent-70);
+
+    color: var(--accent-80);
 }
 
 a.-ia:not(.keep-color):hover {
-    color: var(--purple);
+    text-decoration-color: var(--accent-60);
+
+    color: var(--accent-70);
 }
 
 .ipa,
 .ipa * {
-    color: var(--bright-purple);
+    color: var(--accent-80);
 }
 
 a.disabled {

@@ -169,14 +169,14 @@
         border-radius: 2147483647px;
         user-select: none;
 
-        border: 2px solid var(--accent-component-border);
-        color: var(--accent-component-text);
-        background: var(--accent-component-bg);
+        border: 2px solid var(--accent-80);
+        color: var(--accent-90);
+        background: var(--accent-5);
     }
 
     .project .tags .tag:hover {
         cursor: pointer;
-        background: var(--accent-component-bg-light);
+        background: var(--accent-20);
     }
 
     .project :global(.-ba h1) {

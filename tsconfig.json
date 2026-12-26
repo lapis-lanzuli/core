@@ -1,6 +1,6 @@
 {
     "extends": "$app/tsconfig",
-    "include": ["src", "test", "*", "../inCremental-wiki/inCremental"],
+    "include": ["src", "test", "*"],
     "exclude": ["src/service-worker"],
 
     "compilerOptions": {
