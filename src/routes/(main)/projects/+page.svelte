@@ -78,6 +78,22 @@
         </div>
 
         <div class="project">
+            <Ba href="https://github.com/lapis-lanzuli/lzdropsync" external>
+                <h1>lzdropsync</h1>
+            </Ba>
+
+            <p>
+                an audio player CLI that syncs specific moments in audio to a
+                precise timestamp
+            </p>
+
+            <div class="tags">
+                <div class="tag">cli</div>
+                <div class="tag">python</div>
+            </div>
+        </div>
+
+        <div class="project">
             <Ba href="https://incremental-wiki.lapis-lanzuli.dev" external>
                 <h1>inCremental</h1>
             </Ba>
@@ -91,8 +107,8 @@
         </div>
 
         <div class="project">
-            <Ba href="https://github.com/lapis-lanzuli/la-peace-grub" external>
-                <h1>la-peace-grub</h1>
+            <Ba href="https://github.com/lapis-lanzuli/lzgrubtheme" external>
+                <h1>lzgrubtheme</h1>
             </Ba>
 
             <p>funni grub theme thingamabob</p>
@@ -114,6 +130,19 @@
                 <div class="tag">misc</div>
                 <div class="tag">cli</div>
                 <div class="tag">lang</div>
+            </div>
+        </div>
+
+        <div class="project">
+            <Ba href="https://github.com/lapis-lanzuli/lzcolors" external>
+                <h1>lzcolors</h1>
+            </Ba>
+
+            <p>a repository containing all of my colors</p>
+
+            <div class="tags">
+                <div class="tag">misc</div>
+                <div class="tag">theme</div>
             </div>
         </div>
     </div>
