@@ -27,10 +27,10 @@ export const descPlaceholder =
 export const LzMeta = {
     title: "lapis-lanzuli.dev",
     dates: {
-        lastUpdated: new Date("2026-12-25T16:02:00+09:00"),
+        lastUpdated: new Date("2026-12-26T19:02:00+09:00"),
         released: new Date("2026-02-08T09:30:00+09:00"),
     },
-    version: "v26.30.2",
+    version: "v26.30.2-1",
     changelog: "/changelog/v26-30-2",
     copyright: "<b>© 2026-2027 Lapis Lanzuli</b> ⬩ do not redistribute.",
 };
