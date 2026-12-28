@@ -17,7 +17,7 @@
 
     <p class="dim">
         viewer discretion is advised. please proceed with caution.<br />
-        keep scrolling below to view the article.
+        keep scrolling below to view the rest.
     </p>
 </blockquote>
 

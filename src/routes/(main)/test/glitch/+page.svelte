@@ -10,7 +10,9 @@
         "АаБбВвГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦцЧчШшЩщЪъЫыЬьЭэЮюЯя";
 
     let el: HTMLSpanElement;
-    let name = "bro is larping as liam tenma 'shitty' ajinomoto :skull:";
+    let name = "never gonna give you up never gonna let you down";
+
+    // got you ;>
 
     onMount(() => {
         const interval = setInterval(() => {

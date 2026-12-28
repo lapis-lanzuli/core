@@ -1,7 +1,6 @@
 <script lang="ts">
     import oldImage from "./assets/old.png";
     import newImage from "./assets/new.png";
-    import Deleted from "#lib/components/Information/Deleted.svelte";
 
     import Meta from "#lib/components/Meta.svelte";
     import { blogMetadata } from "../../../metadata";
@@ -53,12 +52,10 @@
         <b> while still preserving its original personality and charm. </b>
     </p>
 
-    <Deleted />
-
     <blockquote class="info">
-        <b class="col bright green"
-            >That's probably it for this monthly recap!</b
-        ><br />
+        <b class="col bright green">
+            That's probably it for this monthly recap!
+        </b><br />
         Stay tuned for more monthly recaps, and have a nice day.
     </blockquote>
 </section>

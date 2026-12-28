@@ -1,5 +1,66 @@
+<script lang="ts">
+    const normal: string[] = [];
+
+    for (let i = 0; i <= 100; i += 5) normal.push(`--accent-${i}`);
+
+    const desat: string[] = [];
+
+    for (let i = 0; i <= 100; i += 5) desat.push(`--accent-d${i}`);
+
+    const normalterm: string[] = [
+        "black",
+        "red",
+        "orange",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "purple",
+        "magenta",
+    ];
+
+    const darkterm = normalterm.map((e) => {
+        return `dark-${e}`;
+    });
+
+    const brightterm = normalterm.map((e) => {
+        return `bright-${e}`;
+    });
+</script>
+
 <section id="intro">
-    <h1>Color Palette</h1>
+    <h1>colors</h1>
+
+    <h2>accent colors</h2>
+
+    <p>
+        unfortunately for you, i have a <code>#each</code>axe.
+    </p>
+
+    <div class="colors">
+        <div class="color-group">
+            <div class="text">normal</div>
+            {#each normal as n}
+                <div
+                    class="color"
+                    style="background: var({n})"
+                    title="272n{n.replace('--accent-', '')}"
+                ></div>
+            {/each}
+        </div>
+        <div class="color-group">
+            <div class="text">desat</div>
+            {#each desat as d}
+                <div
+                    class="color"
+                    style="background: var({d})"
+                    title="272d{d.replace('--accent-d', '')}"
+                ></div>
+            {/each}
+        </div>
+    </div>
+
+    <h2>normal colors</h2>
 
     <p>
         these were like. heavily inspired by terminal colors. they look pretty
@@ -8,40 +69,34 @@
 
     <div class="colors">
         <div class="color-group">
-            <div class="text">Dark</div>
-            <div class="color dark-black"></div>
-            <div class="color dark-red"></div>
-            <div class="color dark-orange"></div>
-            <div class="color dark-yellow"></div>
-            <div class="color dark-green"></div>
-            <div class="color dark-cyan"></div>
-            <div class="color dark-blue"></div>
-            <div class="color dark-purple"></div>
-            <div class="color dark-magenta"></div>
+            <div class="text">dark</div>
+            {#each darkterm as d}
+                <div
+                    class="color"
+                    style="background: var(--{d})"
+                    title={d}
+                ></div>
+            {/each}
         </div>
         <div class="color-group">
-            <div class="text">Normal</div>
-            <div class="color black"></div>
-            <div class="color red"></div>
-            <div class="color orange"></div>
-            <div class="color yellow"></div>
-            <div class="color green"></div>
-            <div class="color cyan"></div>
-            <div class="color blue"></div>
-            <div class="color purple"></div>
-            <div class="color magenta"></div>
+            <div class="text">normal</div>
+            {#each normalterm as n}
+                <div
+                    class="color"
+                    style="background: var(--{n})"
+                    title={n}
+                ></div>
+            {/each}
         </div>
         <div class="color-group">
-            <div class="text">Bright</div>
-            <div class="color bright-black"></div>
-            <div class="color bright-red"></div>
-            <div class="color bright-orange"></div>
-            <div class="color bright-yellow"></div>
-            <div class="color bright-green"></div>
-            <div class="color bright-cyan"></div>
-            <div class="color bright-blue"></div>
-            <div class="color bright-purple"></div>
-            <div class="color bright-magenta"></div>
+            <div class="text">bright</div>
+            {#each brightterm as b}
+                <div
+                    class="color"
+                    style="background: var(--{b})"
+                    title={b}
+                ></div>
+            {/each}
         </div>
     </div>
 </section>
@@ -57,114 +112,30 @@
         display: flex;
         flex-direction: row;
         align-items: center;
+        flex-wrap: wrap;
         gap: 0.5em;
+
+        background: rgba(100, 0, 255, 0.25);
+        border-radius: 1em;
+        border: 2px solid var(--accent-80);
+        color: var(--accent-90);
+
+        padding: 1em;
     }
 
     .color-group .text {
-        opacity: 0.7;
-        width: 10em;
+        width: 10rem;
     }
 
     .color {
         width: 2em;
         height: 2em;
         border-radius: 0.25em;
-        transition: 2s ease;
+        transition: 200ms ease;
     }
 
     .color:hover {
         transform: scale(1.25);
         cursor: pointer;
-        transition: 200ms ease;
-    }
-
-    .color.dark-black {
-        background: var(--dark-black);
-    }
-    .color.black {
-        background: var(--black);
-    }
-    .color.bright-black {
-        background: var(--bright-black);
-    }
-
-    .color.dark-red {
-        background: var(--dark-red);
-    }
-    .color.red {
-        background: var(--red);
-    }
-    .color.bright-red {
-        background: var(--bright-red);
-    }
-
-    .color.dark-orange {
-        background: var(--dark-orange);
-    }
-    .color.orange {
-        background: var(--orange);
-    }
-    .color.bright-orange {
-        background: var(--bright-orange);
-    }
-
-    .color.dark-yellow {
-        background: var(--dark-yellow);
-    }
-    .color.yellow {
-        background: var(--yellow);
-    }
-    .color.bright-yellow {
-        background: var(--bright-yellow);
-    }
-
-    .color.dark-green {
-        background: var(--dark-green);
-    }
-    .color.green {
-        background: var(--green);
-    }
-    .color.bright-green {
-        background: var(--bright-green);
-    }
-
-    .color.dark-cyan {
-        background: var(--dark-cyan);
-    }
-    .color.cyan {
-        background: var(--cyan);
-    }
-    .color.bright-cyan {
-        background: var(--bright-cyan);
-    }
-
-    .color.dark-blue {
-        background: var(--dark-blue);
-    }
-    .color.blue {
-        background: var(--blue);
-    }
-    .color.bright-blue {
-        background: var(--bright-blue);
-    }
-
-    .color.dark-purple {
-        background: var(--dark-purple);
-    }
-    .color.purple {
-        background: var(--purple);
-    }
-    .color.bright-purple {
-        background: var(--bright-purple);
-    }
-
-    .color.dark-magenta {
-        background: var(--dark-magenta);
-    }
-    .color.magenta {
-        background: var(--magenta);
-    }
-    .color.bright-magenta {
-        background: var(--bright-magenta);
     }
 </style>

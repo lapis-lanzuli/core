@@ -169,13 +169,13 @@
         align-items: stretch;
         gap: 0;
     }
-
+    
     .search-options .search-bar input {
         width: 50rem;
     }
 
     .search-options .search-bar button {
-        background: #7155ff;
+        background: var(--accent-40);
         color: white;
 
         padding: 0 10px;
@@ -183,6 +183,6 @@
         transition: 0.5s ease;
     }
     .search-options .search-bar button:hover {
-        background: #aa91ff;
+        background: var(--accent-50);
     }
 </style>

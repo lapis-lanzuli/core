@@ -63,7 +63,7 @@
             <h3>
                 discord -
 
-                <code>lanzoor</code>
+                <code>lapis_lanzuli</code>
             </h3>
 
             <p>

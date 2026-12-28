@@ -63,9 +63,9 @@ pre:not(.plain) code {
 }
 
 blockquote:not(.plain) {
-    border-left: 4px solid rgba(255, 255, 255, 0.25);
+    border-left: 4px solid var(--accent-80);
     margin-left: 0;
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--accent-d10);
 
     padding: 0.5rem 1rem;
 }
@@ -115,12 +115,6 @@ main {
     display: flex;
     flex-direction: column;
     align-items: stretch;
-}
-
-[data-scale="1"] {
-    main {
-        align-items: center;
-    }
 }
 
 /* TODO: SOMEHOW FIND A WAY TO MAKE THE WACLE AHH SCALING*/
@@ -214,15 +208,20 @@ details.collapsible > summary {
     font-size: 1.1em;
 }
 
-details.collapsible > summary:hover {
+details.collapsible:not([open]) > summary:hover {
     background: var(--accent-d10);
     border-color: var(--accent-d70);
-    font-weight: 600;
 }
 
 details.collapsible[open] > summary {
     background: var(--accent-d20);
+    border-color: var(--accent-d40);
     font-weight: 600;
+}
+
+details.collapsible[open] > summary:hover {
+    background: var(--accent-d20);
+    border-color: var(--accent-d70);
 }
 
 main > section:first-of-type:not(.disable-initial-padding),
@@ -246,4 +245,24 @@ main > section:first-of-type {
 
 details > section {
     padding: 3rem 3rem;
+}
+
+input[type="text"]:not(.plain) {
+    font-family: "JetBrains Mono";
+
+    padding: 1rem;
+    border: 1px solid var(--accent-40);
+    background-color: var(--accent-d10);
+    box-shadow: 0 0 20px var(--accent-d30);
+    color: var(--accent-90);
+    font-size: 1rem;
+}
+
+input[type="text"]:not(.plain)::placeholder {
+    opacity: 0.8;
+}
+
+input[type="text"]:not(.plain):focus {
+    outline: none;
+    border-color: var(--accent-60);
 }

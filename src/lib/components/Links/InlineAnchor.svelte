@@ -38,9 +38,7 @@
     {...props}
     data-sveltekit-reload
 >
-    {@render children?.()}
-
-    {#if external && useArrow}
+    {@render children?.()}{#if external && useArrow}
         <img
             class="arrow"
             aria-hidden="true"

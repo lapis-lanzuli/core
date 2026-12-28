@@ -2,7 +2,7 @@
 
 <style>
     .note {
-        background: white;
+        background: var(--accent-80);
         color: black;
         font-weight: 600;
         padding: 0.1em 0.5em;
@@ -12,6 +12,6 @@
 
     .note:hover {
         background: black;
-        color: white;
+        color: var(--accent-80);
     }
 </style>

@@ -93,11 +93,4 @@
     <canvas bind:this={canvas} onmousemove={handleMouseMove}></canvas>
 
     <p>pretty cool right</p>
-
-    <p>
-        scalars are pretty cool i guess. i just made each dot be more opaque and
-        large depending on the distance to the mouse pointer, and already i've
-        got a nice radial gradient effect. i don't know where i'll use this,
-        though. i probably won't, either. it's kind of cpu expensive.
-    </p>
 </section>

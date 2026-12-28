@@ -13,25 +13,23 @@
 <section>
     <Meta {metadata} />
 
-    <Redirects links={["/testing", "/test"]} />
-
     <p>
-        <b>hey there! you just discovered the testing page :o </b><br />
-        i'm pretty sure i hid it pretty well...<br />
-        well, this section contains some, "tests" with styles and experimental features
-        for debugging purposes. feel free to just ignore this section of the website,
-        there's nothing interesting. really
+        welcome! this is sort of a museum of test pages that i occasionally use
+        to test styles and just see how everything looks.
     </p>
 
     <ul>
         <li>
+            <Ia href="/test/blockquotes">/test/blockquotes</Ia>
+        </li>
+        <li>
             <Ia href="/test/colors">/test/colors</Ia>
         </li>
         <li>
-            <Ia href="/test/icon-blocks">/test/icon-blocks</Ia>
+            <Ia href="/test/glitch">/test/glitch</Ia>
         </li>
         <li>
-            <Ia href="/test/warnings">/test/warnings</Ia>
+            <Ia href="/test/headings">/test/headings</Ia>
         </li>
         <li>
             <Ia href="/test/weird-mouse-effect">/test/weird-mouse-effect</Ia>

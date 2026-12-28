@@ -13,13 +13,13 @@
 <section>
     <Meta {metadata} />
 
-    <h2>registered domains</h2>
+    <h1>registered domains</h1>
 
     <p>
         <b>
-            as of now, the only domains i have purchased that's related to this
-            website are:
-        </b>
+            here's a list of domains i've bought which are related to this
+            website.
+        </b> updated instantly after i buy a new one.
     </p>
 
     <ul>
@@ -31,10 +31,13 @@
             <code>lapis-lanzuli.dev</code>)
         </li>
         <li>
-            <code>lanzoor.dev</code> (the sub-main website)
+            <code>lanzoor.dev</code> (redirects to
+            <code>lapis-lanzuli.dev</code>, although i might renovate it for
+            archived projects)
         </li>
         <li>
-            <code>lanzoor.xyz</code> (redirects to <code>lanzoor.dev</code>)
+            <code>lanzoor.xyz</code> (redirects to
+            <code>lapis-lanzuli.dev</code>)
         </li>
     </ul>
 
@@ -52,12 +55,12 @@
     </p>
 
     <p class="dim">
-        also... i do not own <code>lanzoor.com</code>. it's probably worth
+        also, i do not own <code>lanzoor.com</code>. it's probably worth
         mentioning that it didn't exist until i bought
         <code>lanzoor.dev</code>.
     </p>
 
-    <h2>registrar</h2>
+    <h1>registrar</h1>
 
     <p>
         <b>

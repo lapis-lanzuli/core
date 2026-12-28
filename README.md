@@ -1,8 +1,10 @@
 # core
 
-> the source code for <https://www.lapis-lanzuli.dev>.
+> the thing
 
-## download
+the source code for <https://www.lapis-lanzuli.dev>.
+
+## setup
 
 clone the repository:
 
@@ -10,11 +12,7 @@ clone the repository:
 git clone https://github.com/lapis-lanzuli/core.git
 ```
 
-## installation
-
 enter the `core` directory and install the required dependencies!
-
-> this project was built with `pnpm`.
 
 ```sh
 pnpm install
