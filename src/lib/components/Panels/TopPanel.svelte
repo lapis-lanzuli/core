@@ -115,7 +115,7 @@
 
         z-index: 2147483647;
         background: var(--accent-5);
-        border-bottom: 3px solid var(--accent-80);
+        border-bottom: 0.1rem solid var(--accent-80);
 
         color: #ccc;
 
@@ -142,16 +142,16 @@
     }
 
     :global(#top-panel .logo:hover) {
-        text-shadow: 0 0 20px white;
+        text-shadow: 0 0 1rem white;
     }
 
     :global(#top-panel .logo:hover .head) {
-        text-shadow: 0 0 20px rgb(174, 103, 255);
+        text-shadow: 0 0 1rem rgb(174, 103, 255);
         color: rgb(175, 138, 255);
     }
 
     :global(#top-panel .logo:hover .tail) {
-        text-shadow: 0 0 20px #777;
+        text-shadow: 0 0 1rem #777;
     }
 
     #top-panel .buttons {
@@ -176,9 +176,9 @@
         text-decoration: none;
 
         font-family: "JetBrains Mono";
-        font-size: 20px;
+        font-size: 0.75rem;
 
-        padding: 5px 10px;
+        padding: 0.25rem 0.5rem;
         color: #aaa;
 
         pointer-events: auto;
@@ -187,18 +187,18 @@
     }
 
     #top-panel .links a.current {
-        background: rgb(28, 4, 78);
-        color: rgb(141, 83, 255);
+        background: var(--accent-15);
+        color: var(--accent-60);
     }
 
     #top-panel .links a:not(.current):hover {
         color: rgba(220, 220, 220);
-        text-shadow: 0 0 10px rgba(220, 220, 220, 0.5);
+        text-shadow: 0 0 0.5rem rgba(220, 220, 220, 0.5);
     }
 
     #top-panel .links a.current:hover {
-        color: rgb(168, 124, 255);
-        text-shadow: 0 0 10px rgb(168, 124, 255, 0.5);
+        color: var(--accent-80);
+        text-shadow: 0 0 0.5rem var(--accent-80);
     }
 
     #top-panel img {
@@ -211,7 +211,7 @@
     }
 
     #top-panel img:hover {
-        filter: drop-shadow(0 0 10px #bbb);
+        filter: drop-shadow(0 0 0.5rem #bbb);
         cursor: pointer;
     }
 

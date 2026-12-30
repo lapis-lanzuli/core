@@ -17,9 +17,9 @@ html {
     font-size: clamp(12.5px, calc(1.2vw + 5px), 22.5px);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1000px) {
     html {
-        font-size: clamp(5px, calc(1.2vw + 5px), 10px);
+        font-size: clamp(7.5px, calc(1.2vw + 5px), 10px);
     }
 }
 

@@ -44,9 +44,10 @@
         <h1>please wait...</h1>
 
         <p>
-            this website is currently loading... this probably shouldn't take
+            the website is currently loading... this probably shouldn't take
             more than a second!<br />
-            if this message persists, please try again in a few minutes, or
+            if this message persists, please try again in a few minutes,<br />
+            check your network connection, or
             <Ia href="/contact">get in touch</Ia> with the details.
         </p>
     </div>
@@ -77,47 +78,5 @@
         text-align: center;
 
         z-index: 3000000000;
-
-        background:
-            radial-gradient(
-                ellipse at 50% 45%,
-                rgba(30, 20, 80, 0.25),
-                transparent 65%
-            ),
-            radial-gradient(
-                ellipse at 15% 20%,
-                rgba(0, 100, 140, 0.1),
-                transparent 55%
-            ),
-            radial-gradient(
-                ellipse at 85% 80%,
-                rgba(100, 20, 120, 0.1),
-                transparent 55%
-            ),
-            #050509;
-
-        box-shadow: inset 0 0 200px rgba(255, 255, 255, 0.25);
-    }
-
-    #hydration::after {
-        content: "";
-        position: absolute;
-        inset: -20%;
-        z-index: -1;
-        pointer-events: none;
-
-        background:
-            radial-gradient(
-                ellipse at 30% 60%,
-                rgba(0, 100, 180, 0.01),
-                transparent 45%
-            ),
-            radial-gradient(
-                ellipse at 70% 30%,
-                rgba(130, 40, 180, 0.01),
-                transparent 45%
-            );
-
-        filter: blur(40px);
     }
 </style>

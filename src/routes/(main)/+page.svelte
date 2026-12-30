@@ -80,8 +80,6 @@
 <style lang="css">
     #intro {
         background: rgb(17, 0, 26);
-        padding-left: 10vw;
-        padding-right: 10vw;
     }
 
     #intro .logo {
@@ -117,7 +115,7 @@
 
     #intro button {
         background: transparent;
-        border: 3px solid white;
+        border: 0.15rem solid white;
         color: white;
         padding: 0.5em 1.5em;
 
@@ -132,40 +130,29 @@
     #intro button.profile:hover {
         background: transparent;
         color: rgb(223, 242, 255);
-        text-shadow: 0 0 20px var(--bright-blue);
+        text-shadow: 0 0 2rem var(--bright-blue);
 
         border-color: var(--dark-blue);
 
         box-shadow:
-            inset 0 0 20px var(--dark-blue),
-            -10px -10px 20px var(--dark-cyan),
-            10px 10px 20px var(--dark-purple);
+            inset 0 0 2rem var(--dark-blue),
+            -1rem -1rem 2rem var(--dark-cyan),
+            1rem 1rem 2rem var(--dark-purple);
     }
 
     #intro button.projects {
         color: white;
-        text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        text-shadow: 0 0 1rem rgba(255, 255, 255, 0.5);
         border-color: rgba(255, 255, 255, 0.75);
     }
 
     #intro button.projects:hover {
         background: black;
         color: rgb(235, 202, 255);
-        text-shadow: 0 0 20px var(--dark-purple);
+        text-shadow: 0 0 1rem var(--dark-purple);
         box-shadow:
-            inset 0 0 10px var(--dark-purple),
-            0 10px 20px var(--dark-purple);
+            inset 0 0 0.5rem var(--dark-purple),
+            0 0.5rem 1rem var(--dark-purple);
         border-color: var(--dark-purple);
-    }
-
-    @media (max-width: 1200px) {
-        #intro {
-            padding-left: 5vw;
-            padding-right: 5vw;
-        }
-
-        #intro .tags {
-            font-size: 0.85em;
-        }
     }
 </style>

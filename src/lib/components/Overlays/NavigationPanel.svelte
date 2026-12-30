@@ -114,7 +114,7 @@
         inset: 0 0 0 auto;
         text-align: left;
         background: linear-gradient(to right, var(--accent-5), black);
-        border-left: 3px solid var(--accent-80);
+        border-left: 0.1rem solid var(--accent-80);
         min-width: 40%;
         max-width: 100%;
 
@@ -146,7 +146,7 @@
 
         background: var(--accent-d10);
         padding: 2rem;
-        border: 2px solid var(--accent-d50);
+        border: 0.1rem solid var(--accent-d50);
     }
 
     #navigation .panel .footer {

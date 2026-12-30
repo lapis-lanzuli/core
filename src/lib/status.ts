@@ -5,6 +5,10 @@ export type LzStatus = {
 
 export const LzStatusList: LzStatus[] = [
     {
+        time: new Date("2026-12-29T21:30:00+09:00"),
+        message: "when you C it, you will C it.",
+    },
+    {
         time: new Date("2026-12-26T18:30:00+09:00"),
         message: "I NOW OWN HSL HUE 272!!!!",
     },

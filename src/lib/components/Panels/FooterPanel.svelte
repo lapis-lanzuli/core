@@ -134,7 +134,7 @@
     #footer-panel {
         z-index: 2147483647;
         padding: auto 10%;
-        border-top: 3px solid var(--accent-80);
+        border-top: 0.1rem solid var(--accent-80);
 
         display: flex;
         flex-direction: column;
@@ -151,7 +151,7 @@
 
     #footer-panel #navigation {
         padding: 4em;
-        border-bottom: 3px solid var(--accent-80);
+        border-bottom: 0.1rem solid var(--accent-80);
         background: var(--accent-5);
     }
 
