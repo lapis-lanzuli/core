@@ -49,7 +49,13 @@
             >
                 inputbox
             </Ba>
-            <div class="pnode null"></div>
+            <Ba
+                class="pnode website"
+                href="https://lapis-lanzuli.github.io/clock"
+                external
+            >
+                clock
+            </Ba>
             <div class="pnode null"></div>
             <div class="pnode null"></div>
             <div class="pnode null"></div>
