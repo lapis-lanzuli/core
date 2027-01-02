@@ -1,6 +1,11 @@
 import type { LzMetadata } from "#lib/metadata.ts";
 
 export const changelogMetadata: Record<string, LzMetadata> = {
+    "v27-0-0": {
+        title: "v27.0.0: new year same me",
+        dates: { released: "2026-01-02" },
+    },
+
     "v26-31-1": {
         title: "v26.31.1",
         dates: { released: "2026-12-30" },

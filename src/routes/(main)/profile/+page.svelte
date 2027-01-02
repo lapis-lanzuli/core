@@ -2,31 +2,26 @@
     import { pickRandom, randInt } from "#lib";
     import type { LzMetadata } from "#lib/metadata.js";
     import Meta from "#lib/components/Meta.svelte";
-    import { Ia } from "#lib/components/Links/index.ts";
 
     const profileDesc = "very cool profile image of my original character Iris";
-    const timeFormatter = new Intl.DateTimeFormat("en-US", {
+
+    const formatter = new Intl.DateTimeFormat("en-CA", {
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
         hour: "2-digit",
         minute: "2-digit",
-        hour12: true,
-        timeZone: "Asia/Seoul",
+        second: "2-digit",
+        hourCycle: "h23",
     });
 
-    const dateFormatter = new Intl.DateTimeFormat("en-US", {
-        month: "long",
-        day: "2-digit",
-    });
+    const formatDatetime = () => formatter.format(new Date());
 
-    const formatTime = () => timeFormatter.format(new Date()).toUpperCase();
-    const formatDate = () => dateFormatter.format(new Date());
-
-    let time = $state(formatTime());
-    let date = $state(formatDate());
+    let datetime = $state(formatDatetime());
 
     const interval = setInterval(() => {
-        time = formatTime();
-        date = formatDate();
-    }, 5000);
+        datetime = formatDatetime();
+    }, 500);
 
     $effect(() => {
         return () => clearInterval(interval);
@@ -216,7 +211,7 @@
                     <span
                         title="this counter is updated every 5 seconds. i don't want to overload your browser, yk."
                     >
-                        <b>{time}</b>, <b>{date}</b>
+                        <b>{datetime}</b>
                     </span>
                     in my location.
                 </p>
@@ -305,11 +300,7 @@
             </p>
 
             <div class="stacks">
-                <div class="stack svelte" title="SVELTE SUPREMACY RAHHHH">
-                    SvelteKit
-                </div>
-                ⬩
-                <div class="stack svelte">Svelte</div>
+                <div class="stack svelte">SvelteKit & Svelte</div>
                 ⬩
                 <div class="stack react">React</div>
                 ⬩
@@ -325,7 +316,7 @@
             <div class="stacks">
                 <div class="stack python">Python</div>
                 ⬩
-                <div class="stack c">C</div>
+                <div class="stack c">C23 POSIX200809L</div>
                 ⬩
                 <div class="stack assembly">x86_64 Assembly (NASM Syntax)</div>
             </div>
@@ -573,8 +564,7 @@
                 circle at 50% 80%,
                 rgba(255, 255, 255, 0.025) 20%,
                 transparent 20.1%
-            ),
-            #111;
+            );
     }
 
     #bio > h1 {
